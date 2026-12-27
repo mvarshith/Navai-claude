@@ -1,0 +1,197 @@
+[
+  {
+    "Image_name": "Information Technology (IT & Software)",
+    "image_SNO": 1,
+    "image_url": "https://images.unsplash.com/photo-1753715613434-9c7cb58876b9?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Automobile & Auto Components",
+    "image_SNO": 2,
+    "image_url": "https://images.unsplash.com/photo-1764185800646-f75f7e16e465?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Pharmaceuticals & Healthcare",
+    "image_SNO": 3,
+    "image_url": "https://images.unsplash.com/photo-1748002645678-7f9c04263315?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Textiles & Apparel",
+    "image_SNO": 4,
+    "image_url": "https://images.unsplash.com/photo-1759738096144-b43206226765?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Agriculture & Farming",
+    "image_SNO": 5,
+    "image_url": "https://pd.w.org/2023/05/4266477937e723434.47483459.jpeg"
+  },
+  {
+    "Image_name": "Food Processing",
+    "image_SNO": 6,
+    "image_url": "https://pd.w.org/2023/12/27658d3f720a5168.16320280.jpg"
+  },
+  {
+    "Image_name": "Construction & Infrastructure",
+    "image_SNO": 7,
+    "image_url": "https://images.unsplash.com/photo-1695726865891-abbe58880614?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Electronics & Semiconductor Manufacturing",
+    "image_SNO": 8,
+    "image_url": "https://images.unsplash.com/photo-1649649089599-59782dff8d04?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Oil & Gas",
+    "image_SNO": 9,
+    "image_url": "https://images.unsplash.com/photo-1743723180480-243b89c5ebaa?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Renewable Energy",
+    "image_SNO": 10,
+    "image_url": "https://images.unsplash.com/photo-1724364166910-6003228bad08?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Metals & Mining",
+    "image_SNO": 11,
+    "image_url": "https://images.unsplash.com/photo-1764114909312-c27b89ec7223?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Steel Manufacturing",
+    "image_SNO": 12,
+    "image_url": "https://images.unsplash.com/photo-1535094053740-153cedf59532?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Cement Manufacturing",
+    "image_SNO": 13,
+    "image_url": "https://images.unsplash.com/photo-1728919722219-9a9f1d9e08db?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Logistics & Transportation",
+    "image_SNO": 14,
+    "image_url": "https://pd.w.org/2024/02/49165c1571a57b5b4.71047757.jpg"
+  },
+  {
+    "Image_name": "Banking & Financial Services",
+    "image_SNO": 15,
+    "image_url": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Insurance",
+    "image_SNO": 16,
+    "image_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Tourism & Hospitality",
+    "image_SNO": 17,
+    "image_url": "https://pd.w.org/2024/02/99065cdb494a5be67.42759426.jpg"
+  },
+  {
+    "Image_name": "Chemicals & Petrochemicals",
+    "image_SNO": 18,
+    "image_url": "https://images.unsplash.com/photo-1768128834406-f5b1b962af9d?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Defence & Aerospace",
+    "image_SNO": 19,
+    "image_url": "https://images.unsplash.com/photo-1535094053740-153cedf59532?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Gems & Jewellery",
+    "image_SNO": 20,
+    "image_url": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Retail & E-commerce",
+    "image_SNO": 21,
+    "image_url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "FMCG (Fast-Moving Consumer Goods)",
+    "image_SNO": 22,
+    "image_url": "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Real Estate",
+    "image_SNO": 23,
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Education & EdTech",
+    "image_SNO": 24,
+    "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Telecommunications",
+    "image_SNO": 25,
+    "image_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a2?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Aviation",
+    "image_SNO": 26,
+    "image_url": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Marine & Shipbuilding",
+    "image_SNO": 27,
+    "image_url": "https://images.unsplash.com/photo-1763887487358-2d86e3526852?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Leather & Footwear",
+    "image_SNO": 28,
+    "image_url": "https://images.unsplash.com/photo-1769430838012-8e1270d41f46?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Paper & Packaging",
+    "image_SNO": 29,
+    "image_url": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Plastics & Polymer Manufacturing",
+    "image_SNO": 30,
+    "image_url": "https://images.unsplash.com/photo-1777464375799-768774f30542?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Biotechnology",
+    "image_SNO": 31,
+    "image_url": "https://images.unsplash.com/photo-1748002645678-7f9c04263315?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Medical Devices Manufacturing",
+    "image_SNO": 32,
+    "image_url": "https://images.unsplash.com/photo-1748002645678-7f9c04263315?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Furniture & Wood Manufacturing",
+    "image_SNO": 33,
+    "image_url": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Printing & Publishing",
+    "image_SNO": 34,
+    "image_url": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Fisheries & Seafood Processing",
+    "image_SNO": 35,
+    "image_url": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Sugar & Sugarcane Industry",
+    "image_SNO": 36,
+    "image_url": "https://images.unsplash.com/photo-1696233459756-009788d353ac?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Pulp & Paper Industry",
+    "image_SNO": 37,
+    "image_url": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Automobile Battery & EV Manufacturing",
+    "image_SNO": 38,
+    "image_url": "https://images.unsplash.com/photo-1593941707882-a5bba14938c0?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  },
+  {
+    "Image_name": "Mining Equipment Manufacturing",
+    "image_SNO": 39,
+    "image_url": "https://images.unsplash.com/photo-1764114909312-c27b89ec7223?fm=jpg&q=60&w=3000&auto=format&fit=crop"
+  }
+]

@@ -1,0 +1,4594 @@
+[
+  {
+    "product_id": "PROD-0001",
+    "product_name": "Printed Cotton Polo T-Shirt",
+    "color": "Mustard Yellow",
+    "material": "Cotton",
+    "Business Name": "Velan Garments",
+    "Rating": "4",
+    "Total Ratings": "5,091",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 108, Gandhipuram, Coimbatore, Tamil Nadu - 641012",
+    "Mobile Number": "+91 0021071541",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹340",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3852974/pexels-photo-3852974.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹340"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹323"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹306"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹510 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "EXW Coimbatore; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "8,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0002",
+    "product_name": "Denim Women's Top",
+    "color": "Beige",
+    "material": "Denim",
+    "Business Name": "Pooja Creations",
+    "Rating": "5",
+    "Total Ratings": "10",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 11, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0029838238",
+    "Business Open Timings": "Open 24 hours",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹900",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/15459705/clothing-factory-factory-factory-workers-garment-factory-15459705.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹900"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹855"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹810"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,350 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "5,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0003",
+    "product_name": "Cotton Blend Shorts",
+    "color": "Maroon",
+    "material": "Cotton Blend",
+    "Business Name": "Velan Fabrics",
+    "Rating": "4.9",
+    "Total Ratings": "259",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 214, Sitapura Industrial Area, Jaipur, Rajasthan - 302022",
+    "Mobile Number": "+91 0030260361",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "200 units",
+    "Price per product": "₹320",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620620/pexels-photo-4620620.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "200-399 units",
+        "price_per_unit": "₹320"
+      },
+      {
+        "quantity": "400-999 units",
+        "price_per_unit": "₹304"
+      },
+      {
+        "quantity": "1000+ units",
+        "price_per_unit": "₹288"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹480 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0004",
+    "product_name": "Rayon Women's Kurti",
+    "color": "Red",
+    "material": "Rayon",
+    "Business Name": "Arjun Enterprises",
+    "Rating": "5",
+    "Total Ratings": "5",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 155, Sitapura Industrial Area, Jaipur, Rajasthan - 302022",
+    "Mobile Number": "+91 0098217919",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹770",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/29107942/pexels-photo-29107942/free-photo-of-close-up-of-sewing-machine-with-fabric-and-hands.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹770"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹732"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹693"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,155 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "EXW Jaipur; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0005",
+    "product_name": "Khadi Women's Kurti",
+    "color": "Navy Blue",
+    "material": "Khadi",
+    "Business Name": "Navya Textiles",
+    "Rating": "5",
+    "Total Ratings": "49",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 33, Avinashi Road, Tiruppur, Tamil Nadu - 641603",
+    "Mobile Number": "+91 0027285217",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹1,270",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/11482148/pexels-photo-11482148.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹1,270"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹1,206"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹1,143"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,905 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0006",
+    "product_name": "Cotton Blend Women's Top",
+    "color": "Navy Blue",
+    "material": "Cotton Blend",
+    "Business Name": "Kaveri Exports",
+    "Rating": "4.4",
+    "Total Ratings": "94",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 24, Gandhipuram, Coimbatore, Tamil Nadu - 641012",
+    "Mobile Number": "+91 0029704202",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹740",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620618/pexels-photo-4620618.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹740"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹703"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹666"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,110 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0007",
+    "product_name": "Khadi Jacket",
+    "color": "Pink",
+    "material": "Khadi",
+    "Business Name": "Kaveri Fashions",
+    "Rating": "4.1",
+    "Total Ratings": "6,077",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 82, Bhosari MIDC, Pune, Maharashtra - 411026",
+    "Mobile Number": "+91 0094330500",
+    "Business Open Timings": "Open 9 AM - Closes 10 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹630",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/31359192/blue-collar-workers-blue-collar-workers-factory-worker-indian-blue-collar-workers-31359192.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹630"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹598"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹567"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹945 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "EXW Pune; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "2,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0008",
+    "product_name": "Printed Cotton School Uniform Shirt",
+    "color": "White",
+    "material": "Cotton",
+    "Business Name": "Navya Apparels",
+    "Rating": "4.9",
+    "Total Ratings": "195",
+    "Business Type": "Women's clothing store",
+    "Address": "Plot No. 242, Sector 63, Noida, Uttar Pradesh - 201301",
+    "Mobile Number": "+91 0097779369",
+    "Business Open Timings": "Open 9 AM - Closes 10 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹1,000",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459708/clothing-factory-factory-factory-workers-garment-factory-15459708.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹1,000"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹950"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹900"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,500 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "10,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0009",
+    "product_name": "Polyester Jacket",
+    "color": "Maroon",
+    "material": "Polyester",
+    "Business Name": "Ambika Clothing Company",
+    "Rating": "4.9",
+    "Total Ratings": "100",
+    "Business Type": "Clothing wholesale market place",
+    "Address": "Plot No. 113, Focal Point, Ludhiana, Punjab - 141010",
+    "Mobile Number": "+91 0056069873",
+    "Business Open Timings": "Open 9 AM - Closes 8:30 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹1,280",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/11482124/pexels-photo-11482124.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹1,280"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹1,216"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹1,152"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,920 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "EXW Ludhiana; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0010",
+    "product_name": "Cotton Women's Kurti",
+    "color": "Grey",
+    "material": "Cotton",
+    "Business Name": "Kaveri Traders",
+    "Rating": "4.6",
+    "Total Ratings": "16",
+    "Business Type": "Men's clothing store",
+    "Address": "Plot No. 174, Gandhipuram, Coimbatore, Tamil Nadu - 641012",
+    "Mobile Number": "+91 0009176483",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹590",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459706/clothing-factory-factory-factory-workers-garment-factory-15459706.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹590"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹560"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹531"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹885 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "FCA Coimbatore; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0011",
+    "product_name": "Polyester Women's Kurti",
+    "color": "Mustard Yellow",
+    "material": "Polyester",
+    "Business Name": "Shree Krishna Fabrics",
+    "Rating": "3.9",
+    "Total Ratings": "34",
+    "Business Type": "Clothing wholesale market place",
+    "Address": "Plot No. 57, Okhla Phase II, New Delhi, Delhi - 110020",
+    "Mobile Number": "+91 0083614898",
+    "Business Open Timings": "Open 9 AM - Closes 10 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹850",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620620/pexels-photo-4620620.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹850"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹808"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹765"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,275 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "FCA New Delhi; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "3,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0012",
+    "product_name": "Khadi Men's Formal Shirt",
+    "color": "Beige",
+    "material": "Khadi",
+    "Business Name": "Sakthi Fabrics",
+    "Rating": "4.7",
+    "Total Ratings": "10",
+    "Business Type": "Western apparel store",
+    "Address": "Plot No. 213, Peenya Industrial Area, Bengaluru, Karnataka - 560058",
+    "Mobile Number": "+91 0088792142",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹1,430",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/17710255/pexels-photo-17710255/free-photo-of-sewing-close-up.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹1,430"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹1,358"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹1,287"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹2,145 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0013",
+    "product_name": "Denim Women's Kurti",
+    "color": "Black",
+    "material": "Denim",
+    "Business Name": "Ashok Traders",
+    "Rating": "4.5",
+    "Total Ratings": "436",
+    "Business Type": "Women's clothing store",
+    "Address": "Plot No. 165, Guindy Industrial Estate, Chennai, Tamil Nadu - 600032",
+    "Mobile Number": "+91 0038266236",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹120",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/13295278/pexels-photo-13295278.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹120"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹114"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹108"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹180 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "8,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0014",
+    "product_name": "Khadi Kids T-Shirt",
+    "color": "Maroon",
+    "material": "Khadi",
+    "Business Name": "Vinayaga Apparels",
+    "Rating": "4.8",
+    "Total Ratings": "1,091",
+    "Business Type": "Men's clothing store",
+    "Address": "Plot No. 176, Avinashi Road, Tiruppur, Tamil Nadu - 641603",
+    "Mobile Number": "+91 0021064668",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹250",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3814573/pexels-photo-3814573.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹250"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹238"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹225"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹375 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "FCA Tiruppur; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "8,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0015",
+    "product_name": "Cotton Kids T-Shirt",
+    "color": "Grey",
+    "material": "Cotton",
+    "Business Name": "Shree Krishna Creations",
+    "Rating": "4.4",
+    "Total Ratings": "10",
+    "Business Type": "School supply store",
+    "Address": "Plot No. 101, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0075027595",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹2,075",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/12672112/pexels-photo-12672112.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹2,075"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹1,971"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹1,868"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹3,112 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "8,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0016",
+    "product_name": "Linen Kids T-Shirt",
+    "color": "Beige",
+    "material": "Linen",
+    "Business Name": "Deepam Traders",
+    "Rating": "",
+    "Total Ratings": "",
+    "Business Type": "Clothing supplier",
+    "Address": "Plot No. 167, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0018056583",
+    "Business Open Timings": "Open 24 hours",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹410",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620610/pexels-photo-4620610.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹410"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹390"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹369"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹615 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "EXW Surat; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0017",
+    "product_name": "Linen Men's T-Shirt",
+    "color": "White",
+    "material": "Linen",
+    "Business Name": "Sri Murugan Garments",
+    "Rating": "5",
+    "Total Ratings": "25",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 10, Avinashi Road, Tiruppur, Tamil Nadu - 641603",
+    "Mobile Number": "+91 0099573983",
+    "Business Open Timings": "Open 9 AM - Closes 8:30 PM",
+    "MOQ (Minimum Order Quantity)": "30 units",
+    "Price per product": "₹450",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3852969/pexels-photo-3852969.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "30-59 units",
+        "price_per_unit": "₹450"
+      },
+      {
+        "quantity": "60-149 units",
+        "price_per_unit": "₹428"
+      },
+      {
+        "quantity": "150+ units",
+        "price_per_unit": "₹405"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹675 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0018",
+    "product_name": "Rayon Kids Frock",
+    "color": "Olive Green",
+    "material": "Rayon",
+    "Business Name": "Royal Apparels",
+    "Rating": "4.3",
+    "Total Ratings": "7",
+    "Business Type": "Clothing wholesale market place",
+    "Address": "Plot No. 39, Sitapura Industrial Area, Jaipur, Rajasthan - 302022",
+    "Mobile Number": "+91 0092840569",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "100 units",
+    "Price per product": "₹880",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459704/clothing-factory-factory-factory-workers-garment-factory-15459704.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "100-199 units",
+        "price_per_unit": "₹880"
+      },
+      {
+        "quantity": "200-499 units",
+        "price_per_unit": "₹836"
+      },
+      {
+        "quantity": "500+ units",
+        "price_per_unit": "₹792"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,320 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0019",
+    "product_name": "Polyester Women's Top",
+    "color": "Navy Blue",
+    "material": "Polyester",
+    "Business Name": "Arjun Creations",
+    "Rating": "5",
+    "Total Ratings": "10",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 245, Okhla Phase II, New Delhi, Delhi - 110020",
+    "Mobile Number": "+91 0045851592",
+    "Business Open Timings": "Open 24 hours",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹500",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3814588/pexels-photo-3814588.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹500"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹475"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹450"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹750 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "FCA New Delhi; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0020",
+    "product_name": "Khadi Men's Casual Shirt",
+    "color": "Mustard Yellow",
+    "material": "Khadi",
+    "Business Name": "Meenakshi Textiles",
+    "Rating": "4.8",
+    "Total Ratings": "1,305",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 126, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0025560954",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹900",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3814539/pexels-photo-3814539.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹900"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹855"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹810"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,350 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "EXW Tiruppur; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0021",
+    "product_name": "Rayon Kids T-Shirt",
+    "color": "Olive Green",
+    "material": "Rayon",
+    "Business Name": "Sri Lakshmi Exports",
+    "Rating": "4.7",
+    "Total Ratings": "553",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 108, Peenya Industrial Area, Bengaluru, Karnataka - 560058",
+    "Mobile Number": "+91 0024148943",
+    "Business Open Timings": "Open 9 AM - Closes 10:30 PM",
+    "MOQ (Minimum Order Quantity)": "30 units",
+    "Price per product": "₹1,260",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459707/clothing-factory-factory-factory-workers-garment-factory-15459707.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "30-59 units",
+        "price_per_unit": "₹1,260"
+      },
+      {
+        "quantity": "60-149 units",
+        "price_per_unit": "₹1,197"
+      },
+      {
+        "quantity": "150+ units",
+        "price_per_unit": "₹1,134"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,890 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0022",
+    "product_name": "Polyester School Uniform Shirt",
+    "color": "Navy Blue",
+    "material": "Polyester",
+    "Business Name": "Deepam Textiles",
+    "Rating": "4.9",
+    "Total Ratings": "15",
+    "Business Type": "Clothing supplier",
+    "Address": "Plot No. 219, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0012633617",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹1,190",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620630/pexels-photo-4620630.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹1,190"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹1,130"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹1,071"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,785 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "FCA Tiruppur; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0023",
+    "product_name": "Cotton School Uniform Shirt",
+    "color": "Navy Blue",
+    "material": "Cotton",
+    "Business Name": "Ganesh Apparels",
+    "Rating": "4.9",
+    "Total Ratings": "1,523",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 60, Gandhipuram, Coimbatore, Tamil Nadu - 641012",
+    "Mobile Number": "+91 0068658522",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹1,440",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3852975/pexels-photo-3852975.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹1,440"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹1,368"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹1,296"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹2,160 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0024",
+    "product_name": "Printed Cotton Women's Kurti",
+    "color": "Sky Blue",
+    "material": "Cotton",
+    "Business Name": "Ganesh Textiles",
+    "Rating": "4.6",
+    "Total Ratings": "21",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 140, Sector 63, Noida, Uttar Pradesh - 201301",
+    "Mobile Number": "+91 0071081034",
+    "Business Open Timings": "Open 9 AM - Closes 11 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹180",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620613/pexels-photo-4620613.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹180"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹171"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹162"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹270 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "FCA Noida; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "8,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0025",
+    "product_name": "Cotton Blend Hoodie",
+    "color": "White",
+    "material": "Cotton Blend",
+    "Business Name": "Sri Balaji Fabrics",
+    "Rating": "4.6",
+    "Total Ratings": "836",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 206, Peenya Industrial Area, Bengaluru, Karnataka - 560058",
+    "Mobile Number": "+91 0026991575",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "30 units",
+    "Price per product": "₹410",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/19847790/sewing-machine-19847790.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "30-59 units",
+        "price_per_unit": "₹410"
+      },
+      {
+        "quantity": "60-149 units",
+        "price_per_unit": "₹390"
+      },
+      {
+        "quantity": "150+ units",
+        "price_per_unit": "₹369"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹615 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "EXW Bengaluru; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0026",
+    "product_name": "Cotton Men's Formal Shirt",
+    "color": "Black",
+    "material": "Cotton",
+    "Business Name": "Arjun Fashions",
+    "Rating": "4.8",
+    "Total Ratings": "16",
+    "Business Type": "Boutique",
+    "Address": "Plot No. 20, Focal Point, Ludhiana, Punjab - 141010",
+    "Mobile Number": "+91 0011112651",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹4,800",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459706/clothing-factory-factory-factory-workers-garment-factory-15459706.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹4,800"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹4,560"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹4,320"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹7,200 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "8,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0027",
+    "product_name": "Linen School Uniform Shirt",
+    "color": "Navy Blue",
+    "material": "Linen",
+    "Business Name": "Anand Clothing Company",
+    "Rating": "4.3",
+    "Total Ratings": "558",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 236, Okhla Phase II, New Delhi, Delhi - 110020",
+    "Mobile Number": "+91 0046078147",
+    "Business Open Timings": "Open 9 AM - Closes 10 PM",
+    "MOQ (Minimum Order Quantity)": "30 units",
+    "Price per product": "₹890",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3814573/pexels-photo-3814573.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "30-59 units",
+        "price_per_unit": "₹890"
+      },
+      {
+        "quantity": "60-149 units",
+        "price_per_unit": "₹846"
+      },
+      {
+        "quantity": "150+ units",
+        "price_per_unit": "₹801"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,335 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "FCA New Delhi; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "2,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0028",
+    "product_name": "Rayon Shorts",
+    "color": "Grey",
+    "material": "Rayon",
+    "Business Name": "Sri Balaji Traders",
+    "Rating": "4.8",
+    "Total Ratings": "1,349",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 207, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0088786455",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹1,140",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3852975/pexels-photo-3852975.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹1,140"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹1,083"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹1,026"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,710 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "EXW Surat; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "3,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0029",
+    "product_name": "Denim Track Pants",
+    "color": "Beige",
+    "material": "Denim",
+    "Business Name": "Velan Exports",
+    "Rating": "4",
+    "Total Ratings": "7",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 26, Sitapura Industrial Area, Jaipur, Rajasthan - 302022",
+    "Mobile Number": "+91 0086774703",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹350",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620630/pexels-photo-4620630.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹350"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹332"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹315"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹525 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "EXW Jaipur; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "3,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0030",
+    "product_name": "Linen Polo T-Shirt",
+    "color": "Black",
+    "material": "Linen",
+    "Business Name": "Vijaya Exports",
+    "Rating": "4.8",
+    "Total Ratings": "1,873",
+    "Business Type": "Men's clothing store",
+    "Address": "Plot No. 148, Okhla Phase II, New Delhi, Delhi - 110020",
+    "Mobile Number": "+91 0024105421",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹880",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/17710255/pexels-photo-17710255/free-photo-of-sewing-close-up.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹880"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹836"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹792"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,320 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "EXW New Delhi; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "3,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0031",
+    "product_name": "Rayon Track Pants",
+    "color": "Olive Green",
+    "material": "Rayon",
+    "Business Name": "Sakthi Traders",
+    "Rating": "4.7",
+    "Total Ratings": "85",
+    "Business Type": "Embroidery shop",
+    "Address": "Plot No. 248, Sector 63, Noida, Uttar Pradesh - 201301",
+    "Mobile Number": "+91 0057602235",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹1,600",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/31359192/blue-collar-workers-blue-collar-workers-factory-worker-indian-blue-collar-workers-31359192.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹1,600"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹1,520"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹1,440"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹2,400 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "2,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0032",
+    "product_name": "Cotton Blend Palazzo Pants",
+    "color": "Black",
+    "material": "Cotton Blend",
+    "Business Name": "Surya Textiles",
+    "Rating": "4.4",
+    "Total Ratings": "9",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 73, Sector 63, Noida, Uttar Pradesh - 201301",
+    "Mobile Number": "+91 0091414609",
+    "Business Open Timings": "Open 9 AM - Closes 8:30 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹260",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620620/pexels-photo-4620620.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹260"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹247"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹234"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹390 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0033",
+    "product_name": "Cotton Polo T-Shirt",
+    "color": "Red",
+    "material": "Cotton",
+    "Business Name": "Navya Traders",
+    "Rating": "4.6",
+    "Total Ratings": "21",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 105, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0065272020",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹960",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/12672112/pexels-photo-12672112.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹960"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹912"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹864"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,440 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "EXW Erode; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0034",
+    "product_name": "Linen Women's Kurti",
+    "color": "Sky Blue",
+    "material": "Linen",
+    "Business Name": "Bharat Enterprises",
+    "Rating": "4.8",
+    "Total Ratings": "140",
+    "Business Type": "Custom t-shirt store",
+    "Address": "Plot No. 134, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0057372727",
+    "Business Open Timings": "Open 9 AM - Closes 7:30 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹610",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620618/pexels-photo-4620618.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹610"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹580"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹549"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹915 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "FCA Chennai; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0035",
+    "product_name": "Polyester Men's T-Shirt",
+    "color": "Pink",
+    "material": "Polyester",
+    "Business Name": "Ashok Textiles",
+    "Rating": "4.7",
+    "Total Ratings": "3",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 154, Focal Point, Ludhiana, Punjab - 141010",
+    "Mobile Number": "+91 0064205146",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹1,300",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3852974/pexels-photo-3852974.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹1,300"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹1,235"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹1,170"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,950 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0036",
+    "product_name": "Linen Men's Casual Shirt",
+    "color": "Sky Blue",
+    "material": "Linen",
+    "Business Name": "Gokul Traders",
+    "Rating": "",
+    "Total Ratings": "",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 163, Peenya Industrial Area, Bengaluru, Karnataka - 560058",
+    "Mobile Number": "+91 0072187632",
+    "Business Open Timings": "Open 9 AM - Closes 5 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹1,450",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/29107942/pexels-photo-29107942/free-photo-of-close-up-of-sewing-machine-with-fabric-and-hands.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹1,450"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹1,378"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹1,305"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹2,175 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "FCA Bengaluru; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "3,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0037",
+    "product_name": "Printed Cotton Kids T-Shirt",
+    "color": "Olive Green",
+    "material": "Cotton",
+    "Business Name": "Sri Lakshmi Apparels",
+    "Rating": "4.8",
+    "Total Ratings": "540",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 141, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0060200227",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹680",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/13295278/pexels-photo-13295278.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹680"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹646"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹612"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,020 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "8,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0038",
+    "product_name": "Cotton Men's T-Shirt",
+    "color": "Black",
+    "material": "Cotton",
+    "Business Name": "Shree Krishna Clothing Company",
+    "Rating": "4.9",
+    "Total Ratings": "158",
+    "Business Type": "Custom t-shirt store",
+    "Address": "Plot No. 114, Peenya Industrial Area, Bengaluru, Karnataka - 560058",
+    "Mobile Number": "+91 0034188488",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹670",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620613/pexels-photo-4620613.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹670"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹636"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹603"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,005 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "8,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0039",
+    "product_name": "Printed Cotton Women's Top",
+    "color": "Red",
+    "material": "Cotton",
+    "Business Name": "Velan Fashions",
+    "Rating": "4.1",
+    "Total Ratings": "13",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 119, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0069357943",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹1,000",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/11482148/pexels-photo-11482148.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹1,000"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹950"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹900"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,500 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "EXW Tiruppur; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "8,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0040",
+    "product_name": "Linen Palazzo Pants",
+    "color": "Sky Blue",
+    "material": "Linen",
+    "Business Name": "Priya Apparels",
+    "Rating": "4",
+    "Total Ratings": "11,606",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 73, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0027026037",
+    "Business Open Timings": "Open 9 AM - Closes 9:45 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹1,080",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/15459708/clothing-factory-factory-factory-workers-garment-factory-15459708.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹1,080"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹1,026"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹972"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,620 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "5,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0041",
+    "product_name": "Cotton Blend Men's Formal Shirt",
+    "color": "Olive Green",
+    "material": "Cotton Blend",
+    "Business Name": "Royal Fabrics",
+    "Rating": "4.9",
+    "Total Ratings": "97",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 57, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0075999483",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹870",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3814539/pexels-photo-3814539.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹870"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹826"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹783"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,305 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "EXW Surat; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "5,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0042",
+    "product_name": "Linen Track Pants",
+    "color": "Red",
+    "material": "Linen",
+    "Business Name": "Shree Krishna Apparels",
+    "Rating": "4.4",
+    "Total Ratings": "55",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 46, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0065773315",
+    "Business Open Timings": "Open 9 AM - Closes 7:30 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹330",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3814588/pexels-photo-3814588.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹330"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹314"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹297"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹495 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0043",
+    "product_name": "Printed Cotton Men's T-Shirt",
+    "color": "Maroon",
+    "material": "Cotton",
+    "Business Name": "Kumaran Textiles",
+    "Rating": "4.3",
+    "Total Ratings": "1,284",
+    "Business Type": "Dress store",
+    "Address": "Plot No. 71, Avinashi Road, Tiruppur, Tamil Nadu - 641603",
+    "Mobile Number": "+91 0059680570",
+    "Business Open Timings": "Open 9 AM - Closes soon",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹2,425",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459704/clothing-factory-factory-factory-workers-garment-factory-15459704.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹2,425"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹2,304"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹2,182"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹3,638 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0044",
+    "product_name": "Denim Polo T-Shirt",
+    "color": "White",
+    "material": "Denim",
+    "Business Name": "Vijaya Garments",
+    "Rating": "5",
+    "Total Ratings": "26",
+    "Business Type": "Saree Shop",
+    "Address": "Plot No. 207, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0076227573",
+    "Business Open Timings": "Open 9 AM - Closes 7 AM Sat",
+    "MOQ (Minimum Order Quantity)": "5 units",
+    "Price per product": "₹3,575",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3852969/pexels-photo-3852969.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "5-9 units",
+        "price_per_unit": "₹3,575"
+      },
+      {
+        "quantity": "10-24 units",
+        "price_per_unit": "₹3,396"
+      },
+      {
+        "quantity": "25+ units",
+        "price_per_unit": "₹3,218"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹5,362 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "FCA Surat; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "8,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0045",
+    "product_name": "Denim Palazzo Pants",
+    "color": "Sky Blue",
+    "material": "Denim",
+    "Business Name": "Bharat Exports",
+    "Rating": "4.6",
+    "Total Ratings": "2,739",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 135, Guindy Industrial Estate, Chennai, Tamil Nadu - 600032",
+    "Mobile Number": "+91 0048688889",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "10 units",
+    "Price per product": "₹440",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620610/pexels-photo-4620610.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "10-19 units",
+        "price_per_unit": "₹440"
+      },
+      {
+        "quantity": "20-49 units",
+        "price_per_unit": "₹418"
+      },
+      {
+        "quantity": "50+ units",
+        "price_per_unit": "₹396"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹660 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "EXW Chennai; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "8,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0046",
+    "product_name": "Linen Jacket",
+    "color": "White",
+    "material": "Linen",
+    "Business Name": "Kumaran Garments",
+    "Rating": "4.7",
+    "Total Ratings": "3",
+    "Business Type": "Wholesaler",
+    "Address": "Plot No. 121, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0079312429",
+    "Business Open Timings": "Open 9 AM - Closes 7:30 PM",
+    "MOQ (Minimum Order Quantity)": "10 units",
+    "Price per product": "₹3,400",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/11482124/pexels-photo-11482124.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "10-19 units",
+        "price_per_unit": "₹3,400"
+      },
+      {
+        "quantity": "20-49 units",
+        "price_per_unit": "₹3,230"
+      },
+      {
+        "quantity": "50+ units",
+        "price_per_unit": "₹3,060"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹5,100 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "3,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0047",
+    "product_name": "Printed Cotton Men's Casual Shirt",
+    "color": "Olive Green",
+    "material": "Cotton",
+    "Business Name": "Vinayaga Clothing Company",
+    "Rating": "4.4",
+    "Total Ratings": "13",
+    "Business Type": "Clothes and fabric wholesaler",
+    "Address": "Plot No. 153, Sitapura Industrial Area, Jaipur, Rajasthan - 302022",
+    "Mobile Number": "+91 0004831356",
+    "Business Open Timings": "Open 9 AM - Closes 9:45 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹1,480",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459707/clothing-factory-factory-factory-workers-garment-factory-15459707.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹1,480"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹1,406"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹1,332"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹2,220 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "3,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0048",
+    "product_name": "Printed Cotton Palazzo Pants",
+    "color": "White",
+    "material": "Cotton",
+    "Business Name": "Deepam Enterprises",
+    "Rating": "5",
+    "Total Ratings": "2,220",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 170, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0099695844",
+    "Business Open Timings": "Open 24 hours",
+    "MOQ (Minimum Order Quantity)": "100 units",
+    "Price per product": "₹700",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459705/clothing-factory-factory-factory-workers-garment-factory-15459705.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "100-199 units",
+        "price_per_unit": "₹700"
+      },
+      {
+        "quantity": "200-499 units",
+        "price_per_unit": "₹665"
+      },
+      {
+        "quantity": "500+ units",
+        "price_per_unit": "₹630"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,050 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "3,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0049",
+    "product_name": "Polyester Shorts",
+    "color": "Olive Green",
+    "material": "Polyester",
+    "Business Name": "Sri Balaji Exports",
+    "Rating": "4.9",
+    "Total Ratings": "11",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 229, Sanath Nagar, Hyderabad, Telangana - 500018",
+    "Mobile Number": "+91 0098355296",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "100 units",
+    "Price per product": "₹800",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620620/pexels-photo-4620620.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "100-199 units",
+        "price_per_unit": "₹800"
+      },
+      {
+        "quantity": "200-499 units",
+        "price_per_unit": "₹760"
+      },
+      {
+        "quantity": "500+ units",
+        "price_per_unit": "₹720"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,200 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "5,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0050",
+    "product_name": "Polyester Kids Frock",
+    "color": "Mustard Yellow",
+    "material": "Polyester",
+    "Business Name": "Priya Fashions",
+    "Rating": "5",
+    "Total Ratings": "63",
+    "Business Type": "Custom tailor",
+    "Address": "Plot No. 133, Andheri East, Mumbai, Maharashtra - 400093",
+    "Mobile Number": "+91 0061132856",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "100 units",
+    "Price per product": "₹3,500",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/19847790/sewing-machine-19847790.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "100-199 units",
+        "price_per_unit": "₹3,500"
+      },
+      {
+        "quantity": "200-499 units",
+        "price_per_unit": "₹3,325"
+      },
+      {
+        "quantity": "500+ units",
+        "price_per_unit": "₹3,150"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹5,250 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "FCA Mumbai; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0051",
+    "product_name": "Polyester Kids T-Shirt",
+    "color": "Navy Blue",
+    "material": "Polyester",
+    "Business Name": "Jai Hind Creations",
+    "Rating": "4.9",
+    "Total Ratings": "285",
+    "Business Type": "Custom t-shirt store",
+    "Address": "Plot No. 5, Bhosari MIDC, Pune, Maharashtra - 411026",
+    "Mobile Number": "+91 0002704495",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹140",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459704/clothing-factory-factory-factory-workers-garment-factory-15459704.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹140"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹133"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹126"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹210 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0052",
+    "product_name": "Polyester Men's Formal Shirt",
+    "color": "White",
+    "material": "Polyester",
+    "Business Name": "Sri Murugan Exports",
+    "Rating": "4.6",
+    "Total Ratings": "88",
+    "Business Type": "Youth clothing store",
+    "Address": "Plot No. 120, Bhosari MIDC, Pune, Maharashtra - 411026",
+    "Mobile Number": "+91 0025518330",
+    "Business Open Timings": "Open 9 AM - Closes 10 PM",
+    "MOQ (Minimum Order Quantity)": "200 units",
+    "Price per product": "₹1,320",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3852969/pexels-photo-3852969.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "200-399 units",
+        "price_per_unit": "₹1,320"
+      },
+      {
+        "quantity": "400-999 units",
+        "price_per_unit": "₹1,254"
+      },
+      {
+        "quantity": "1000+ units",
+        "price_per_unit": "₹1,188"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,980 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "EXW Pune; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "3,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0053",
+    "product_name": "Linen Shorts",
+    "color": "Sky Blue",
+    "material": "Linen",
+    "Business Name": "Surya Apparels",
+    "Rating": "4.4",
+    "Total Ratings": "121",
+    "Business Type": "Corporate office",
+    "Address": "Plot No. 118, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0077148742",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "30 units",
+    "Price per product": "₹1,100",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3814573/pexels-photo-3814573.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "30-59 units",
+        "price_per_unit": "₹1,100"
+      },
+      {
+        "quantity": "60-149 units",
+        "price_per_unit": "₹1,045"
+      },
+      {
+        "quantity": "150+ units",
+        "price_per_unit": "₹990"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,650 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "FCA Tiruppur; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0054",
+    "product_name": "Linen Kids Frock",
+    "color": "Olive Green",
+    "material": "Linen",
+    "Business Name": "Ambika Fabrics",
+    "Rating": "4.7",
+    "Total Ratings": "25",
+    "Business Type": "Wholesaler",
+    "Address": "Plot No. 145, Andheri East, Mumbai, Maharashtra - 400093",
+    "Mobile Number": "+91 0097501313",
+    "Business Open Timings": "Open 9 AM - Closes 7:30 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹4,150",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/17710255/pexels-photo-17710255/free-photo-of-sewing-close-up.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹4,150"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹3,942"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹3,735"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹6,225 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "8,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0055",
+    "product_name": "Cotton Blend Men's Casual Shirt",
+    "color": "Black",
+    "material": "Cotton Blend",
+    "Business Name": "New Star Creations",
+    "Rating": "5",
+    "Total Ratings": "36",
+    "Business Type": "Tailor",
+    "Address": "Plot No. 59, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0061611047",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "10 units",
+    "Price per product": "₹970",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3852974/pexels-photo-3852974.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "10-19 units",
+        "price_per_unit": "₹970"
+      },
+      {
+        "quantity": "20-49 units",
+        "price_per_unit": "₹922"
+      },
+      {
+        "quantity": "50+ units",
+        "price_per_unit": "₹873"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,455 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Tiruppur; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "2,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0056",
+    "product_name": "Polyester Hoodie",
+    "color": "Beige",
+    "material": "Polyester",
+    "Business Name": "Vinayaga Fashions",
+    "Rating": "4.4",
+    "Total Ratings": "14",
+    "Business Type": "Men's clothing store",
+    "Address": "Plot No. 160, Sector 63, Noida, Uttar Pradesh - 201301",
+    "Mobile Number": "+91 0038912164",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 AM Sat",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹360",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/11482124/pexels-photo-11482124.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹360"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹342"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹324"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹540 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0057",
+    "product_name": "Polyester Polo T-Shirt",
+    "color": "White",
+    "material": "Polyester",
+    "Business Name": "Kaveri Fabrics",
+    "Rating": "4.3",
+    "Total Ratings": "9",
+    "Business Type": "Garment Exporter",
+    "Address": "Plot No. 65, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0033613578",
+    "Business Open Timings": "Open 9 AM - Closes 6 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹620",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620630/pexels-photo-4620630.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹620"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹589"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹558"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹930 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0058",
+    "product_name": "Cotton Shorts",
+    "color": "Black",
+    "material": "Cotton",
+    "Business Name": "Gokul Garments",
+    "Rating": "1.6",
+    "Total Ratings": "14",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 35, Avinashi Road, Tiruppur, Tamil Nadu - 641603",
+    "Mobile Number": "+91 0095781961",
+    "Business Open Timings": "",
+    "MOQ (Minimum Order Quantity)": "200 units",
+    "Price per product": "₹1,060",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/11482148/pexels-photo-11482148.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "200-399 units",
+        "price_per_unit": "₹1,060"
+      },
+      {
+        "quantity": "400-999 units",
+        "price_per_unit": "₹1,007"
+      },
+      {
+        "quantity": "1000+ units",
+        "price_per_unit": "₹954"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,590 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0059",
+    "product_name": "Khadi School Uniform Shirt",
+    "color": "Beige",
+    "material": "Khadi",
+    "Business Name": "Sri Lakshmi Fashions",
+    "Rating": "4.5",
+    "Total Ratings": "11",
+    "Business Type": "Fabric wholesaler",
+    "Address": "Plot No. 144, Avinashi Road, Tiruppur, Tamil Nadu - 641603",
+    "Mobile Number": "+91 0008284725",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹4,250",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/12672112/pexels-photo-12672112.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹4,250"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹4,038"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹3,825"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹6,375 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "FCA Tiruppur; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0060",
+    "product_name": "Printed Cotton Kids Frock",
+    "color": "Sky Blue",
+    "material": "Cotton",
+    "Business Name": "Ambika Traders",
+    "Rating": "4.8",
+    "Total Ratings": "569",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 117, Avinashi Road, Tiruppur, Tamil Nadu - 641603",
+    "Mobile Number": "+91 0090637315",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "100 units",
+    "Price per product": "₹450",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620613/pexels-photo-4620613.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "100-199 units",
+        "price_per_unit": "₹450"
+      },
+      {
+        "quantity": "200-499 units",
+        "price_per_unit": "₹428"
+      },
+      {
+        "quantity": "500+ units",
+        "price_per_unit": "₹405"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹675 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0061",
+    "product_name": "Cotton Women's Top",
+    "color": "Sky Blue",
+    "material": "Cotton",
+    "Business Name": "Saraswathi Traders",
+    "Rating": "4.6",
+    "Total Ratings": "50",
+    "Business Type": "Uniform store",
+    "Address": "Plot No. 37, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0078966714",
+    "Business Open Timings": "Open 9 AM - Closes 6 PM",
+    "MOQ (Minimum Order Quantity)": "10 units",
+    "Price per product": "₹3,700",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3852975/pexels-photo-3852975.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "10-19 units",
+        "price_per_unit": "₹3,700"
+      },
+      {
+        "quantity": "20-49 units",
+        "price_per_unit": "₹3,515"
+      },
+      {
+        "quantity": "50+ units",
+        "price_per_unit": "₹3,330"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹5,550 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "3,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0062",
+    "product_name": "Cotton Blend Kids T-Shirt",
+    "color": "Maroon",
+    "material": "Cotton Blend",
+    "Business Name": "Sri Lakshmi Textiles",
+    "Rating": "4.8",
+    "Total Ratings": "127",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 121, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0029077744",
+    "Business Open Timings": "Open 9 AM - Closes 8:30 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹710",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459708/clothing-factory-factory-factory-workers-garment-factory-15459708.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹710"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹674"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹639"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,065 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0063",
+    "product_name": "Polyester Men's Casual Shirt",
+    "color": "White",
+    "material": "Polyester",
+    "Business Name": "Annai Fashions",
+    "Rating": "4.9",
+    "Total Ratings": "1,377",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 135, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0049884459",
+    "Business Open Timings": "Open 9 AM - Closes 10 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹530",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620610/pexels-photo-4620610.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹530"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹504"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹477"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹795 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "EXW Surat; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "5,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0064",
+    "product_name": "Denim Shorts",
+    "color": "Black",
+    "material": "Denim",
+    "Business Name": "Annai Clothing Company",
+    "Rating": "4.6",
+    "Total Ratings": "26,632",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 249, Okhla Phase II, New Delhi, Delhi - 110020",
+    "Mobile Number": "+91 0075735014",
+    "Business Open Timings": "Open 9 AM - Closes 10 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹300",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3814539/pexels-photo-3814539.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹300"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹285"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹270"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹450 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "2,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0065",
+    "product_name": "Polyester Palazzo Pants",
+    "color": "Navy Blue",
+    "material": "Polyester",
+    "Business Name": "Velan Clothing Company",
+    "Rating": "4",
+    "Total Ratings": "42",
+    "Business Type": "Corporate office",
+    "Address": "Plot No. 57, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0069897835",
+    "Business Open Timings": "Open 9 AM - Closes 6:30 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹450",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459706/clothing-factory-factory-factory-workers-garment-factory-15459706.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹450"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹428"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹405"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹675 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "EXW Erode; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0066",
+    "product_name": "Khadi Hoodie",
+    "color": "Grey",
+    "material": "Khadi",
+    "Business Name": "Sri Balaji Clothing Company",
+    "Rating": "4.7",
+    "Total Ratings": "20",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 209, Focal Point, Ludhiana, Punjab - 141010",
+    "Mobile Number": "+91 0085427014",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹1,360",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/31359192/blue-collar-workers-blue-collar-workers-factory-worker-indian-blue-collar-workers-31359192.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹1,360"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹1,292"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹1,224"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹2,040 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "FCA Ludhiana; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0067",
+    "product_name": "Cotton Blend Track Pants",
+    "color": "White",
+    "material": "Cotton Blend",
+    "Business Name": "Anand Textiles",
+    "Rating": "4.4",
+    "Total Ratings": "98",
+    "Business Type": "Men's clothing store",
+    "Address": "Plot No. 76, Peenya Industrial Area, Bengaluru, Karnataka - 560058",
+    "Mobile Number": "+91 0034331778",
+    "Business Open Timings": "Open 9 AM - Closes 6 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹1,380",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/13295278/pexels-photo-13295278.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹1,380"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹1,311"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹1,242"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹2,070 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Bengaluru; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0068",
+    "product_name": "Rayon Men's Formal Shirt",
+    "color": "Grey",
+    "material": "Rayon",
+    "Business Name": "Kaveri Creations",
+    "Rating": "4.8",
+    "Total Ratings": "1,519",
+    "Business Type": "Men's clothing store",
+    "Address": "Plot No. 79, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0018926180",
+    "Business Open Timings": "Open 9 AM - Closes 10 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹740",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/15459707/clothing-factory-factory-factory-workers-garment-factory-15459707.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹740"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹703"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹666"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,110 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "3,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0069",
+    "product_name": "Rayon Hoodie",
+    "color": "Black",
+    "material": "Rayon",
+    "Business Name": "Mahalaxmi Garments",
+    "Rating": "4.1",
+    "Total Ratings": "260",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 96, Andheri East, Mumbai, Maharashtra - 400093",
+    "Mobile Number": "+91 0002371126",
+    "Business Open Timings": "Open 9 AM - Closes soon",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹1,150",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3814588/pexels-photo-3814588.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹1,150"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹1,092"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹1,035"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,725 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Mumbai; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0070",
+    "product_name": "Rayon Polo T-Shirt",
+    "color": "Beige",
+    "material": "Rayon",
+    "Business Name": "Surya Garments",
+    "Rating": "4.9",
+    "Total Ratings": "479",
+    "Business Type": "Garment Exporter",
+    "Address": "Plot No. 138, Bhosari MIDC, Pune, Maharashtra - 411026",
+    "Mobile Number": "+91 0016409090",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹640",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620618/pexels-photo-4620618.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹640"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹608"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹576"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹960 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "10,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0071",
+    "product_name": "Printed Cotton Jacket",
+    "color": "Mustard Yellow",
+    "material": "Cotton",
+    "Business Name": "Surya Exports",
+    "Rating": "4.8",
+    "Total Ratings": "25",
+    "Business Type": "School supply store",
+    "Address": "Plot No. 235, Focal Point, Ludhiana, Punjab - 141010",
+    "Mobile Number": "+91 0091170718",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹4,125",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/15459705/clothing-factory-factory-factory-workers-garment-factory-15459705.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹4,125"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹3,919"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹3,712"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹6,188 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0072",
+    "product_name": "Linen Hoodie",
+    "color": "Grey",
+    "material": "Linen",
+    "Business Name": "Pooja Fashions",
+    "Rating": "4.7",
+    "Total Ratings": "32",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 153, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0034028697",
+    "Business Open Timings": "Open 9 AM - Closes 9:45 PM",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹960",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/29107942/pexels-photo-29107942/free-photo-of-close-up-of-sewing-machine-with-fabric-and-hands.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹960"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹912"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹864"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,440 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0073",
+    "product_name": "Denim School Uniform Shirt",
+    "color": "Sky Blue",
+    "material": "Denim",
+    "Business Name": "Gokul Textiles",
+    "Rating": "",
+    "Total Ratings": "",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 147, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0077242540",
+    "Business Open Timings": "Closed",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹1,210",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3814539/pexels-photo-3814539.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹1,210"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹1,150"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹1,089"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,815 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0074",
+    "product_name": "Denim Men's Casual Shirt",
+    "color": "Olive Green",
+    "material": "Denim",
+    "Business Name": "Gokul Creations",
+    "Rating": "4.7",
+    "Total Ratings": "69",
+    "Business Type": "Custom t-shirt store",
+    "Address": "Plot No. 160, Sanath Nagar, Hyderabad, Telangana - 500018",
+    "Mobile Number": "+91 0085780116",
+    "Business Open Timings": "Open 9 AM - Closes 6 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹4,125",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/11482124/pexels-photo-11482124.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹4,125"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹3,919"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹3,712"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹6,188 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "EXW Hyderabad; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "5,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0075",
+    "product_name": "Printed Cotton Shorts",
+    "color": "Black",
+    "material": "Cotton",
+    "Business Name": "Annai Textiles",
+    "Rating": "4.8",
+    "Total Ratings": "169",
+    "Business Type": "Children's clothing store",
+    "Address": "Plot No. 41, Sanath Nagar, Hyderabad, Telangana - 500018",
+    "Mobile Number": "+91 0087774653",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "30 units",
+    "Price per product": "₹800",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/13295278/pexels-photo-13295278.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "30-59 units",
+        "price_per_unit": "₹800"
+      },
+      {
+        "quantity": "60-149 units",
+        "price_per_unit": "₹760"
+      },
+      {
+        "quantity": "150+ units",
+        "price_per_unit": "₹720"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,200 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "2,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0076",
+    "product_name": "Cotton Jacket",
+    "color": "Olive Green",
+    "material": "Cotton",
+    "Business Name": "Jai Hind Enterprises",
+    "Rating": "4.3",
+    "Total Ratings": "70",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 134, Focal Point, Ludhiana, Punjab - 141010",
+    "Mobile Number": "+91 0032904791",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹1,300",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/15459706/clothing-factory-factory-factory-workers-garment-factory-15459706.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹1,300"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹1,235"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹1,170"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,950 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Ludhiana; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "8,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0077",
+    "product_name": "Khadi Shorts",
+    "color": "Sky Blue",
+    "material": "Khadi",
+    "Business Name": "Saraswathi Apparels",
+    "Rating": "3.9",
+    "Total Ratings": "33",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 76, Sanath Nagar, Hyderabad, Telangana - 500018",
+    "Mobile Number": "+91 0032400977",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "200 units",
+    "Price per product": "₹1,170",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620618/pexels-photo-4620618.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "200-399 units",
+        "price_per_unit": "₹1,170"
+      },
+      {
+        "quantity": "400-999 units",
+        "price_per_unit": "₹1,112"
+      },
+      {
+        "quantity": "1000+ units",
+        "price_per_unit": "₹1,053"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,755 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "EXW Hyderabad; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "10,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0078",
+    "product_name": "Khadi Men's T-Shirt",
+    "color": "Pink",
+    "material": "Khadi",
+    "Business Name": "Sai Ram Enterprises",
+    "Rating": "4.8",
+    "Total Ratings": "8",
+    "Business Type": "Fabric wholesaler",
+    "Address": "Plot No. 189, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0002399215",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹225",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/31359192/blue-collar-workers-blue-collar-workers-factory-worker-indian-blue-collar-workers-31359192.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹225"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹214"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹202"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹338 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "FCA Chennai; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "8,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0079",
+    "product_name": "Denim Hoodie",
+    "color": "Black",
+    "material": "Denim",
+    "Business Name": "Meenakshi Creations",
+    "Rating": "4.1",
+    "Total Ratings": "111",
+    "Business Type": "Sportwear manufacturer",
+    "Address": "Plot No. 195, Focal Point, Ludhiana, Punjab - 141010",
+    "Mobile Number": "+91 0030427844",
+    "Business Open Timings": "Open 9 AM - Closes 8:30 PM",
+    "MOQ (Minimum Order Quantity)": "10 units",
+    "Price per product": "₹3,800",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3852969/pexels-photo-3852969.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "10-19 units",
+        "price_per_unit": "₹3,800"
+      },
+      {
+        "quantity": "20-49 units",
+        "price_per_unit": "₹3,610"
+      },
+      {
+        "quantity": "50+ units",
+        "price_per_unit": "₹3,420"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹5,700 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "8,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0080",
+    "product_name": "Khadi Women's Top",
+    "color": "Beige",
+    "material": "Khadi",
+    "Business Name": "Sri Murugan Apparels",
+    "Rating": "4.6",
+    "Total Ratings": "323",
+    "Business Type": "Non-governmental organization",
+    "Address": "Plot No. 132, Andheri East, Mumbai, Maharashtra - 400093",
+    "Mobile Number": "+91 0023063201",
+    "Business Open Timings": "Open 9 AM - Closes 5 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹1,225",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620610/pexels-photo-4620610.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹1,225"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹1,164"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹1,102"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,838 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "FCA Mumbai; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0081",
+    "product_name": "Cotton Blend Men's T-Shirt",
+    "color": "Navy Blue",
+    "material": "Cotton Blend",
+    "Business Name": "Vinayaga Enterprises",
+    "Rating": "4.9",
+    "Total Ratings": "81",
+    "Business Type": "Wholesaler",
+    "Address": "Plot No. 116, Okhla Phase II, New Delhi, Delhi - 110020",
+    "Mobile Number": "+91 0019377903",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹2,650",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/29107942/pexels-photo-29107942/free-photo-of-close-up-of-sewing-machine-with-fabric-and-hands.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹2,650"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹2,518"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹2,385"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹3,975 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "5,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0082",
+    "product_name": "Denim Kids T-Shirt",
+    "color": "Navy Blue",
+    "material": "Denim",
+    "Business Name": "Meenakshi Traders",
+    "Rating": "4.1",
+    "Total Ratings": "1,298",
+    "Business Type": "Designer Clothing Store",
+    "Address": "Plot No. 133, Gandhipuram, Coimbatore, Tamil Nadu - 641012",
+    "Mobile Number": "+91 0032015034",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹760",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620613/pexels-photo-4620613.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹760"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹722"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹684"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,140 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "8,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0083",
+    "product_name": "Rayon Women's Top",
+    "color": "Beige",
+    "material": "Rayon",
+    "Business Name": "Sri Lakshmi Clothing Company",
+    "Rating": "4.2",
+    "Total Ratings": "5",
+    "Business Type": "T-shirt store",
+    "Address": "Plot No. 89, Narol, Ahmedabad, Gujarat - 382405",
+    "Mobile Number": "+91 0088541531",
+    "Business Open Timings": "Open 9 AM - Closes 6 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹2,475",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/15459705/clothing-factory-factory-factory-workers-garment-factory-15459705.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹2,475"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹2,351"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹2,228"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹3,712 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "EXW Ahmedabad; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "2,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0084",
+    "product_name": "Printed Cotton Track Pants",
+    "color": "White",
+    "material": "Cotton",
+    "Business Name": "Surya Fashions",
+    "Rating": "4.9",
+    "Total Ratings": "145",
+    "Business Type": "Craft store",
+    "Address": "Plot No. 61, Narol, Ahmedabad, Gujarat - 382405",
+    "Mobile Number": "+91 0089269266",
+    "Business Open Timings": "Open 9 AM - Closes 3 PM · Reopens 5 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹650",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459707/clothing-factory-factory-factory-workers-garment-factory-15459707.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹650"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹618"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹585"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹975 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "EXW Ahmedabad; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "8,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0085",
+    "product_name": "Denim Kids Frock",
+    "color": "White",
+    "material": "Denim",
+    "Business Name": "Jai Hind Fashions",
+    "Rating": "2.3",
+    "Total Ratings": "3",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 90, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0003342144",
+    "Business Open Timings": "Open 9 AM - Closes 10:30 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹1,250",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/12672112/pexels-photo-12672112.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹1,250"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹1,188"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹1,125"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,875 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "8,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0086",
+    "product_name": "Cotton Palazzo Pants",
+    "color": "Red",
+    "material": "Cotton",
+    "Business Name": "Deepam Creations",
+    "Rating": "4.3",
+    "Total Ratings": "3",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 97, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0075703304",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "200 units",
+    "Price per product": "₹160",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620620/pexels-photo-4620620.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "200-399 units",
+        "price_per_unit": "₹160"
+      },
+      {
+        "quantity": "400-999 units",
+        "price_per_unit": "₹152"
+      },
+      {
+        "quantity": "1000+ units",
+        "price_per_unit": "₹144"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹240 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "5,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0087",
+    "product_name": "Denim Men's Formal Shirt",
+    "color": "Grey",
+    "material": "Denim",
+    "Business Name": "Ganesh Fashions",
+    "Rating": "4.7",
+    "Total Ratings": "89",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 245, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0003328863",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹970",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/17710255/pexels-photo-17710255/free-photo-of-sewing-close-up.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹970"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹922"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹873"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,455 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Surat; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "2,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0088",
+    "product_name": "Printed Cotton Hoodie",
+    "color": "Pink",
+    "material": "Cotton",
+    "Business Name": "Priya Clothing Company",
+    "Rating": "3.9",
+    "Total Ratings": "831",
+    "Business Type": "Fabric wholesaler",
+    "Address": "Plot No. 18, Narol, Ahmedabad, Gujarat - 382405",
+    "Mobile Number": "+91 0055588663",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "25 units",
+    "Price per product": "₹1,880",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/31359192/blue-collar-workers-blue-collar-workers-factory-worker-indian-blue-collar-workers-31359192.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "25-49 units",
+        "price_per_unit": "₹1,880"
+      },
+      {
+        "quantity": "50-124 units",
+        "price_per_unit": "₹1,786"
+      },
+      {
+        "quantity": "125+ units",
+        "price_per_unit": "₹1,692"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹2,820 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Ahmedabad; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "8,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0089",
+    "product_name": "Cotton Blend Kids Frock",
+    "color": "Beige",
+    "material": "Cotton Blend",
+    "Business Name": "Deepam Exports",
+    "Rating": "4.3",
+    "Total Ratings": "1,185",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 243, Okhla Phase II, New Delhi, Delhi - 110020",
+    "Mobile Number": "+91 0086648419",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "200 units",
+    "Price per product": "₹1,320",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/17710255/pexels-photo-17710255/free-photo-of-sewing-close-up.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "200-399 units",
+        "price_per_unit": "₹1,320"
+      },
+      {
+        "quantity": "400-999 units",
+        "price_per_unit": "₹1,254"
+      },
+      {
+        "quantity": "1000+ units",
+        "price_per_unit": "₹1,188"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,980 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "FCA New Delhi; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "3,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0090",
+    "product_name": "Printed Cotton Men's Formal Shirt",
+    "color": "Navy Blue",
+    "material": "Cotton",
+    "Business Name": "Sri Lakshmi Fabrics",
+    "Rating": "4.4",
+    "Total Ratings": "231",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 107, Focal Point, Ludhiana, Punjab - 141010",
+    "Mobile Number": "+91 0026875334",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "200 units",
+    "Price per product": "₹1,230",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/11482124/pexels-photo-11482124.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "200-399 units",
+        "price_per_unit": "₹1,230"
+      },
+      {
+        "quantity": "400-999 units",
+        "price_per_unit": "₹1,168"
+      },
+      {
+        "quantity": "1000+ units",
+        "price_per_unit": "₹1,107"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,845 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Ludhiana; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0091",
+    "product_name": "Rayon School Uniform Shirt",
+    "color": "Red",
+    "material": "Rayon",
+    "Business Name": "Meenakshi Apparels",
+    "Rating": "4.6",
+    "Total Ratings": "322",
+    "Business Type": "Fabric wholesaler",
+    "Address": "Plot No. 95, Avinashi Road, Tiruppur, Tamil Nadu - 641603",
+    "Mobile Number": "+91 0050518296",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹1,190",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3814588/pexels-photo-3814588.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹1,190"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹1,130"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹1,071"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,785 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Tiruppur; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0092",
+    "product_name": "Linen Women's Top",
+    "color": "Beige",
+    "material": "Linen",
+    "Business Name": "Anand Garments",
+    "Rating": "4.1",
+    "Total Ratings": "565",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 220, Bhosari MIDC, Pune, Maharashtra - 411026",
+    "Mobile Number": "+91 0009317276",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "10 units",
+    "Price per product": "₹1,330",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3814588/pexels-photo-3814588.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "10-19 units",
+        "price_per_unit": "₹1,330"
+      },
+      {
+        "quantity": "20-49 units",
+        "price_per_unit": "₹1,264"
+      },
+      {
+        "quantity": "50+ units",
+        "price_per_unit": "₹1,197"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,995 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "2,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0093",
+    "product_name": "Polyester Track Pants",
+    "color": "White",
+    "material": "Polyester",
+    "Business Name": "Sakthi Clothing Company",
+    "Rating": "4.5",
+    "Total Ratings": "272",
+    "Business Type": "Fabric wholesaler",
+    "Address": "Plot No. 101, Gandhipuram, Coimbatore, Tamil Nadu - 641012",
+    "Mobile Number": "+91 0034043523",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹1,210",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/17710255/pexels-photo-17710255/free-photo-of-sewing-close-up.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹1,210"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹1,150"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹1,089"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,815 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "10,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0094",
+    "product_name": "Cotton Blend Jacket",
+    "color": "Black",
+    "material": "Cotton Blend",
+    "Business Name": "Saraswathi Fashions",
+    "Rating": "4.3",
+    "Total Ratings": "370",
+    "Business Type": "Garment Exporter",
+    "Address": "Plot No. 200, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0091880777",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹2,200",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/31359192/blue-collar-workers-blue-collar-workers-factory-worker-indian-blue-collar-workers-31359192.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹2,200"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹2,090"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹1,980"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹3,300 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "10,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0095",
+    "product_name": "Cotton Blend Polo T-Shirt",
+    "color": "Olive Green",
+    "material": "Cotton Blend",
+    "Business Name": "Sri Balaji Enterprises",
+    "Rating": "4.4",
+    "Total Ratings": "581",
+    "Business Type": "Garment Exporter",
+    "Address": "Plot No. 227, Sanath Nagar, Hyderabad, Telangana - 500018",
+    "Mobile Number": "+91 0039551504",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹610",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/19847790/sewing-machine-19847790.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹610"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹580"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹549"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹915 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "8,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0096",
+    "product_name": "Cotton Kids Frock",
+    "color": "Sky Blue",
+    "material": "Cotton",
+    "Business Name": "Deepam Apparels",
+    "Rating": "4.2",
+    "Total Ratings": "425",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 162, Andheri East, Mumbai, Maharashtra - 400093",
+    "Mobile Number": "+91 0039173722",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "75 units",
+    "Price per product": "₹1,700",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/31359192/blue-collar-workers-blue-collar-workers-factory-worker-indian-blue-collar-workers-31359192.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "75-149 units",
+        "price_per_unit": "₹1,700"
+      },
+      {
+        "quantity": "150-374 units",
+        "price_per_unit": "₹1,615"
+      },
+      {
+        "quantity": "375+ units",
+        "price_per_unit": "₹1,530"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹2,550 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "EXW Mumbai; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "2,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0097",
+    "product_name": "Cotton Blend School Uniform Shirt",
+    "color": "Navy Blue",
+    "material": "Cotton Blend",
+    "Business Name": "Surya Clothing Company",
+    "Rating": "4.1",
+    "Total Ratings": "1,153",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 99, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0086879449",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹2,380",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620613/pexels-photo-4620613.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹2,380"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹2,261"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹2,142"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹1,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹3,570 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "FCA Chennai; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0098",
+    "product_name": "Khadi Polo T-Shirt",
+    "color": "Beige",
+    "material": "Khadi",
+    "Business Name": "Sri Balaji Fashions",
+    "Rating": "4.4",
+    "Total Ratings": "1,223",
+    "Business Type": "Fabric wholesaler",
+    "Address": "Plot No. 41, Palladam Road, Tiruppur, Tamil Nadu - 641604",
+    "Mobile Number": "+91 0000188572",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹1,170",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3814588/pexels-photo-3814588.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹1,170"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹1,112"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹1,053"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,755 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "EXW Tiruppur; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0099",
+    "product_name": "Rayon Men's Casual Shirt",
+    "color": "Grey",
+    "material": "Rayon",
+    "Business Name": "Arjun Apparels",
+    "Rating": "3.9",
+    "Total Ratings": "213",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 58, Sector 63, Noida, Uttar Pradesh - 201301",
+    "Mobile Number": "+91 0049028428",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹1,540",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/19847790/sewing-machine-19847790.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹1,540"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹1,463"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹1,386"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹2,310 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "FCA Noida; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bale packing",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0100",
+    "product_name": "Khadi Palazzo Pants",
+    "color": "White",
+    "material": "Khadi",
+    "Business Name": "Royal Clothing Company",
+    "Rating": "4.1",
+    "Total Ratings": "585",
+    "Business Type": "Uniform store",
+    "Address": "Plot No. 31, Guindy Industrial Estate, Chennai, Tamil Nadu - 600032",
+    "Mobile Number": "+91 0024465629",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹2,400",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/3852975/pexels-photo-3852975.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹2,400"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹2,280"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹2,160"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹3,600 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "EXW Chennai; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0101",
+    "product_name": "Cotton Track Pants",
+    "color": "Maroon",
+    "material": "Cotton",
+    "Business Name": "Ashok Fabrics",
+    "Rating": "4.5",
+    "Total Ratings": "1,115",
+    "Business Type": "Uniform store",
+    "Address": "Plot No. 142, Brough Road, Erode, Tamil Nadu - 638001",
+    "Mobile Number": "+91 0064481810",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹2,180",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/3852975/pexels-photo-3852975.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹2,180"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹2,071"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹1,962"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹3,270 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "2,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0102",
+    "product_name": "Cotton Blend Women's Kurti",
+    "color": "Pink",
+    "material": "Cotton Blend",
+    "Business Name": "Ganesh Enterprises",
+    "Rating": "4.9",
+    "Total Ratings": "703",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 215, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0048495342",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "30 units",
+    "Price per product": "₹860",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/11482148/pexels-photo-11482148.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "30-59 units",
+        "price_per_unit": "₹860"
+      },
+      {
+        "quantity": "60-149 units",
+        "price_per_unit": "₹817"
+      },
+      {
+        "quantity": "150+ units",
+        "price_per_unit": "₹774"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹5,000; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,290 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "10,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0103",
+    "product_name": "Cotton Hoodie",
+    "color": "Grey",
+    "material": "Cotton",
+    "Business Name": "New Star Textiles",
+    "Rating": "4.7",
+    "Total Ratings": "380",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 51, Sanath Nagar, Hyderabad, Telangana - 500018",
+    "Mobile Number": "+91 0088766070",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹1,080",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/29107942/pexels-photo-29107942/free-photo-of-close-up-of-sewing-machine-with-fabric-and-hands.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹1,080"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹1,026"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹972"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,620 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "CPT buyer's city; seller pays carriage",
+    "Production Capacity & Quality Remedies": "5,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0104",
+    "product_name": "Rayon Palazzo Pants",
+    "color": "Beige",
+    "material": "Rayon",
+    "Business Name": "Annai Garments",
+    "Rating": "3.8",
+    "Total Ratings": "1,440",
+    "Business Type": "Clothing wholesaler",
+    "Address": "Plot No. 13, Bhosari MIDC, Pune, Maharashtra - 411026",
+    "Mobile Number": "+91 0023344955",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "30 units",
+    "Price per product": "₹1,300",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/videos/15459706/clothing-factory-factory-factory-workers-garment-factory-15459706.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "30-59 units",
+        "price_per_unit": "₹1,300"
+      },
+      {
+        "quantity": "60-149 units",
+        "price_per_unit": "₹1,235"
+      },
+      {
+        "quantity": "150+ units",
+        "price_per_unit": "₹1,170"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹1,950 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "EXW Pune; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "8,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0105",
+    "product_name": "Rayon Men's T-Shirt",
+    "color": "Beige",
+    "material": "Rayon",
+    "Business Name": "Royal Creations",
+    "Rating": "4.5",
+    "Total Ratings": "144",
+    "Business Type": "Fabric wholesaler",
+    "Address": "Plot No. 124, Ring Road, Surat, Gujarat - 395002",
+    "Mobile Number": "+91 0055716282",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹1,780",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/13295278/pexels-photo-13295278.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "15–20 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹1,780"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹1,691"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹1,602"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹2,670 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0106",
+    "product_name": "Linen Men's Formal Shirt",
+    "color": "Black",
+    "material": "Linen",
+    "Business Name": "Ambika Fashions",
+    "Rating": "4.0",
+    "Total Ratings": "1,001",
+    "Business Type": "Clothing manufacturer",
+    "Address": "Plot No. 233, Peenya Industrial Area, Bengaluru, Karnataka - 560058",
+    "Mobile Number": "+91 0014498961",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "50 units",
+    "Price per product": "₹970",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/15459708/clothing-factory-factory-factory-workers-garment-factory-15459708.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "50-99 units",
+        "price_per_unit": "₹970"
+      },
+      {
+        "quantity": "100-249 units",
+        "price_per_unit": "₹922"
+      },
+      {
+        "quantity": "250+ units",
+        "price_per_unit": "₹873"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹1,455 per piece plus shipping",
+    "Payment Terms": "100% advance",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "8,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0107",
+    "product_name": "Denim Men's T-Shirt",
+    "color": "Maroon",
+    "material": "Denim",
+    "Business Name": "Navya Clothing Company",
+    "Rating": "4.5",
+    "Total Ratings": "339",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 76, Ambattur Industrial Estate, Chennai, Tamil Nadu - 600058",
+    "Mobile Number": "+91 0008315078",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "10 units",
+    "Price per product": "₹1,490",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/videos/15459706/clothing-factory-factory-factory-workers-garment-factory-15459706.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "7–10 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "10-19 units",
+        "price_per_unit": "₹1,490"
+      },
+      {
+        "quantity": "20-49 units",
+        "price_per_unit": "₹1,416"
+      },
+      {
+        "quantity": "50+ units",
+        "price_per_unit": "₹1,341"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹2,235 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "FCA Chennai; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "5,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0108",
+    "product_name": "Denim Jacket",
+    "color": "Black",
+    "material": "Denim",
+    "Business Name": "Vinayaga Creations",
+    "Rating": "4.2",
+    "Total Ratings": "1,131",
+    "Business Type": "Garment Exporter",
+    "Address": "Plot No. 109, Sanath Nagar, Hyderabad, Telangana - 500018",
+    "Mobile Number": "+91 0045837933",
+    "Business Open Timings": "Open 9 AM - Closes 9 PM",
+    "MOQ (Minimum Order Quantity)": "120 units",
+    "Price per product": "₹2,160",
+    "Customize": "NO",
+    "image_url": "https://images.pexels.com/photos/4620610/pexels-photo-4620610.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "5–7 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "120-239 units",
+        "price_per_unit": "₹2,160"
+      },
+      {
+        "quantity": "240-599 units",
+        "price_per_unit": "₹2,052"
+      },
+      {
+        "quantity": "600+ units",
+        "price_per_unit": "₹1,944"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "No tooling cost; standard designs remain the seller's property",
+    "Sample Policy": "Pay and get your sample: ₹3,240 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "EXW Hyderabad; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "3,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0109",
+    "product_name": "Cotton Men's Casual Shirt",
+    "color": "Beige",
+    "material": "Cotton",
+    "Business Name": "Mahalaxmi Creations",
+    "Rating": "4.8",
+    "Total Ratings": "1,495",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 2, Sector 63, Noida, Uttar Pradesh - 201301",
+    "Mobile Number": "+91 0082180519",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "100 units",
+    "Price per product": "₹1,870",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620630/pexels-photo-4620630.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "10–14 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "100-199 units",
+        "price_per_unit": "₹1,870"
+      },
+      {
+        "quantity": "200-499 units",
+        "price_per_unit": "₹1,776"
+      },
+      {
+        "quantity": "500+ units",
+        "price_per_unit": "₹1,683"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹2,805 per piece plus shipping",
+    "Payment Terms": "30% advance, 70% before dispatch",
+    "Incoterms & Delivery": "EXW Noida; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "10,000 units per month; credit note for defects reported within 10 days",
+    "packaging type": "Individual poly bag, master carton",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0110",
+    "product_name": "Khadi Track Pants",
+    "color": "Maroon",
+    "material": "Khadi",
+    "Business Name": "Sakthi Textiles",
+    "Rating": "3.9",
+    "Total Ratings": "778",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 42, Narol, Ahmedabad, Gujarat - 382405",
+    "Mobile Number": "+91 0028152912",
+    "Business Open Timings": "Open 9 AM - Closes 7 PM",
+    "MOQ (Minimum Order Quantity)": "12 units",
+    "Price per product": "₹230",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620610/pexels-photo-4620610.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "12-23 units",
+        "price_per_unit": "₹230"
+      },
+      {
+        "quantity": "24-59 units",
+        "price_per_unit": "₹218"
+      },
+      {
+        "quantity": "60+ units",
+        "price_per_unit": "₹207"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹345 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "DAP buyer's address; seller pays freight",
+    "Production Capacity & Quality Remedies": "10,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0111",
+    "product_name": "Khadi Kids Frock",
+    "color": "Mustard Yellow",
+    "material": "Khadi",
+    "Business Name": "Anand Fashions",
+    "Rating": "4.4",
+    "Total Ratings": "648",
+    "Business Type": "Clothing store",
+    "Address": "Plot No. 73, Guindy Industrial Estate, Chennai, Tamil Nadu - 600032",
+    "Mobile Number": "+91 0061730236",
+    "Business Open Timings": "Open 9 AM - Closes 8 PM",
+    "MOQ (Minimum Order Quantity)": "20 units",
+    "Price per product": "₹1,910",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/4620610/pexels-photo-4620610.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "12–18 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "20-39 units",
+        "price_per_unit": "₹1,910"
+      },
+      {
+        "quantity": "40-99 units",
+        "price_per_unit": "₹1,814"
+      },
+      {
+        "quantity": "100+ units",
+        "price_per_unit": "₹1,719"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹3,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹2,865 per piece plus shipping",
+    "Payment Terms": "50% advance, 50% before dispatch",
+    "Incoterms & Delivery": "EXW Chennai; buyer arranges transport",
+    "Production Capacity & Quality Remedies": "10,000 units per month; free replacement for defects reported within 7 days",
+    "packaging type": "Bulk packed in carton boxes",
+    "offered_whiteLabel": "Yes",
+    "Distribution": "Wholesale"
+  },
+  {
+    "product_id": "PROD-0112",
+    "product_name": "Rayon Jacket",
+    "color": "Sky Blue",
+    "material": "Rayon",
+    "Business Name": "Sai Ram Fabrics",
+    "Rating": "4.7",
+    "Total Ratings": "1,105",
+    "Business Type": "Fabric wholesaler",
+    "Address": "Plot No. 139, Narol, Ahmedabad, Gujarat - 382405",
+    "Mobile Number": "+91 0076592928",
+    "Business Open Timings": "Open 9 AM - Closes 9:30 PM",
+    "MOQ (Minimum Order Quantity)": "150 units",
+    "Price per product": "₹2,190",
+    "Customize": "YES",
+    "image_url": "https://images.pexels.com/photos/17710255/pexels-photo-17710255/free-photo-of-sewing-close-up.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "isSample": true,
+    "Lead Time": "20–25 days",
+    "Unit Pricing & Tiers": [
+      {
+        "quantity": "150-299 units",
+        "price_per_unit": "₹2,190"
+      },
+      {
+        "quantity": "300-749 units",
+        "price_per_unit": "₹2,080"
+      },
+      {
+        "quantity": "750+ units",
+        "price_per_unit": "₹1,971"
+      }
+    ],
+    "Tooling / NRE Cost & IP": "One-time design setup fee ₹2,500; buyer owns the custom designs",
+    "Sample Policy": "Pay and get your sample: ₹3,285 per piece plus shipping",
+    "Payment Terms": "40% advance, 60% on delivery",
+    "Incoterms & Delivery": "FCA Ahmedabad; seller hands over to buyer's carrier",
+    "Production Capacity & Quality Remedies": "10,000 units per month; rework or replacement for defects reported within 15 days",
+    "packaging type": "Recycled paper wrap, carton box",
+    "offered_whiteLabel": "No",
+    "Distribution": "Wholesale"
+  }
+]
