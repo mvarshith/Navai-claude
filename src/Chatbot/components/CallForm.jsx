@@ -8,7 +8,7 @@ const fields = [
   { name: 'call_time', label: 'Call time (IST)', type: 'time' },
 ]
 
-function CallForm({ onSent, onCancel }) {
+function CallForm({ product, onSent, onCancel }) {
   const [values, setValues] = useState({})
   const [sending, setSending] = useState(false)
   const [error, setError] = useState('')
@@ -21,7 +21,7 @@ function CallForm({ onSent, onCancel }) {
     setSending(true)
     setError('')
     try {
-      await sendToSales({ subject: 'New sales call request', ...values })
+      await sendToSales({ subject: 'New sales call request', ...(product && { product }), ...values })
       onSent(values)
     } catch {
       setError('Could not send. Please try again.')

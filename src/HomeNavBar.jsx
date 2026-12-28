@@ -15,27 +15,40 @@ function HomeNavBar() {
   // Which popup is open: 'login', 'quote', 'sent' or none
   const [popup, setPopup] = useState('')
   const close = () => setPopup('')
+  const [menu, setMenu] = useState(false)
+
+  function open(name) {
+    setMenu(false)
+    setPopup(name)
+  }
 
   return (
-    <header className='flex flex-wrap items-center justify-between gap-4 px-[6%] py-3 bg-white border-b border-emerald-100'>
-      <img src={NavaiLogo} alt='Navai' className='w-24' />
-      <nav className='flex flex-wrap gap-6 text-sm font-semibold'>
-        <a href='#categories'>Categories</a>
-        <a href='#products'>Products</a>
-        <a href='#services'>Services</a>
-        <a href='#how'>How it works</a>
-      </nav>
-      <div className='flex flex-wrap items-center gap-3 text-sm font-semibold'>
+    <header className='flex flex-wrap items-center justify-between gap-x-4 px-4 lg:px-[6%] py-3 bg-white border-b border-emerald-100'>
+      <img src={NavaiLogo} alt='Navai' className='w-20 lg:w-24' />
+
+      <div className='flex items-center gap-2 lg:order-3'>
+        <button onClick={() => open('quote')} className='cursor-pointer rounded-xl bg-emerald-700 px-4 py-2 lg:px-5 lg:py-3 text-sm font-semibold text-white'>Request Quote</button>
+        <button onClick={() => setMenu(!menu)} aria-label='Menu' aria-expanded={menu}
+          className='h-10 w-10 cursor-pointer rounded-xl border border-emerald-200 text-xl lg:hidden'>{menu ? '×' : '☰'}</button>
+      </div>
+
+      {/* Phones: hidden until the menu button is tapped. Big screens: always visible */}
+      <div className={`${menu ? 'flex' : 'hidden'} w-full flex-col gap-3 pt-3 text-sm font-semibold lg:order-2 lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:items-center lg:justify-between lg:pt-0`}>
+        <nav onClick={() => setMenu(false)} className='flex flex-col lg:mx-auto lg:flex-row lg:gap-6'>
+          <a href='#categories' className='py-2'>Categories</a>
+          <a href='#products' className='py-2'>Products</a>
+          <a href='#services' className='py-2'>Services</a>
+          <a href='#how' className='py-2'>How it works</a>
+        </nav>
         {user ? (
-          <>
+          <div className='flex flex-wrap items-center gap-3'>
             <span className='max-w-40 truncate'>{user.user_metadata.full_name || user.email}</span>
             {role && <span className='rounded-full bg-emerald-50 px-3 py-1 capitalize text-emerald-800'>{role}</span>}
             <button onClick={() => supabase.auth.signOut()} className='cursor-pointer text-emerald-800'>Log out</button>
-          </>
+          </div>
         ) : (
-          <button onClick={() => setPopup('login')} className='cursor-pointer rounded-xl border border-emerald-700 px-5 py-3 text-emerald-800'>Log in / Sign up</button>
+          <button onClick={() => open('login')} className='cursor-pointer rounded-xl border border-emerald-700 px-5 py-2 lg:py-3 text-emerald-800'>Log in / Sign up</button>
         )}
-        <button onClick={() => setPopup('quote')} className='cursor-pointer rounded-xl bg-emerald-700 px-5 py-3 text-white'>Request Quote</button>
       </div>
 
       <NewPassword />
