@@ -1,6 +1,19 @@
+import { useState } from 'react'
+import { signOut } from 'firebase/auth'
 import NavaiLogo from './assets/Navai.png'
+import { auth } from './firebase'
+import useUser from './auth/useUser'
+import LoginModal from './auth/LoginModal'
+import LoginGate from './auth/LoginGate'
+import Modal from './Modal'
+import EnquiryForm from './Chatbot/components/EnquiryForm'
 
 function HomeNavBar() {
+  const user = useUser()
+  // Which popup is open: 'login', 'quote', 'sent' or none
+  const [popup, setPopup] = useState('')
+  const close = () => setPopup('')
+
   return (
     <header className='flex flex-wrap items-center justify-between gap-4 px-[6%] py-3 bg-white border-b border-emerald-100'>
       <img src={NavaiLogo} alt='Navai' className='w-24' />
@@ -10,7 +23,30 @@ function HomeNavBar() {
         <a href='#services'>Services</a>
         <a href='#how'>How it works</a>
       </nav>
-      <a href='#chat' className='rounded-xl bg-emerald-700 px-5 py-3 text-sm font-semibold text-white'>Request Quote</a>
+      <div className='flex flex-wrap items-center gap-3 text-sm font-semibold'>
+        {user ? (
+          <>
+            <span className='max-w-40 truncate'>{user.displayName || user.email}</span>
+            <button onClick={() => signOut(auth)} className='cursor-pointer text-emerald-800'>Log out</button>
+          </>
+        ) : (
+          <button onClick={() => setPopup('login')} className='cursor-pointer rounded-xl border border-emerald-700 px-5 py-3 text-emerald-800'>Log in / Sign up</button>
+        )}
+        <button onClick={() => setPopup('quote')} className='cursor-pointer rounded-xl bg-emerald-700 px-5 py-3 text-white'>Request Quote</button>
+      </div>
+
+      {popup === 'login' && <LoginModal onClose={close} />}
+      {(popup === 'quote' || popup === 'sent') && (
+        <Modal title='Request a quote' onClose={close}>
+          {popup === 'sent' ? (
+            <p role='status'>Thanks! Our sales team will contact you.</p>
+          ) : (
+            <LoginGate>
+              <EnquiryForm onSent={() => setPopup('sent')} />
+            </LoginGate>
+          )}
+        </Modal>
+      )}
     </header>
   )
 }

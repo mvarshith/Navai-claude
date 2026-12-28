@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import sendToSales from '../../sendToSales'
 
+const productField = { name: 'product', label: 'Product', type: 'text' }
+
 const fields = [
   { name: 'quantity', label: 'Quantity needed', type: 'number' },
   { name: 'budget_per_piece', label: 'Budget per piece (₹)', type: 'number' },
@@ -9,14 +11,16 @@ const fields = [
   { name: 'email', label: 'Email', type: 'email' },
   { name: 'delivery_city', label: 'Delivery city', type: 'text' },
   { name: 'required_by', label: 'Required by', type: 'date' },
+  { name: 'details', label: 'Fabric or other details (optional)', type: 'text', optional: true },
 ]
 
-function EnquiryForm({ item, onSent }) {
+// item comes from the chatbot. Without it (Request Quote), the form asks for the product
+function EnquiryForm({ item, onSent, onChange }) {
   const [values, setValues] = useState({})
   const [sending, setSending] = useState(false)
   const [error, setError] = useState('')
 
-  const moq = parseInt(item['MOQ (Minimum Order Quantity)'], 10)
+  const shownFields = item ? fields : [productField, ...fields]
 
   async function handleSubmit(event) {
     event.preventDefault()
@@ -24,9 +28,8 @@ function EnquiryForm({ item, onSent }) {
     setError('')
     try {
       await sendToSales({
-        subject: `New enquiry: ${item.product_name}`,
-        product: item.product_name,
-        product_id: item.product_id,
+        subject: `New enquiry: ${item?.product ?? values.product}`,
+        ...(item && { product: item.product }),
         ...values,
       })
       onSent()
@@ -38,17 +41,23 @@ function EnquiryForm({ item, onSent }) {
 
   return (
     <form onSubmit={handleSubmit} className='shrink-0 grid grid-cols-1 sm:grid-cols-2 gap-2 rounded-2xl border border-emerald-100 p-3 text-xs'>
-      {fields.map((field) => (
+      {item && (
+        <p className='flex items-center justify-between gap-2 text-sm font-semibold sm:col-span-2'>
+          {item.product}
+          <button type='button' onClick={onChange} className='cursor-pointer text-emerald-800 underline'>Change</button>
+        </p>
+      )}
+      {shownFields.map((field) => (
         <label key={field.name} className='flex flex-col gap-1'>
           {field.label}
-          <input required type={field.type} min={field.type === 'number' ? 1 : undefined}
+          <input required={!field.optional} type={field.type} min={field.type === 'number' ? 1 : undefined}
             value={values[field.name] || ''}
             onChange={(event) => setValues({ ...values, [field.name]: event.target.value })}
             className='rounded-lg border border-emerald-200 px-3 py-1.5 text-sm' />
         </label>
       ))}
-      {values.quantity && Number(values.quantity) < moq && (
-        <p className='text-amber-800 sm:col-span-2'>Note: the minimum order for this product is {moq} units.</p>
+      {values.quantity && item && Number(values.quantity) < item.moq && (
+        <p className='text-amber-800 sm:col-span-2'>Note: the minimum order for this product starts at {item.moq} units.</p>
       )}
       {error && <p role='alert' className='text-red-700 sm:col-span-2'>{error}</p>}
       <button disabled={sending} className='cursor-pointer self-end rounded-lg bg-emerald-700 py-2 font-semibold text-white'>

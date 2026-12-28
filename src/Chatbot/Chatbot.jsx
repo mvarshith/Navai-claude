@@ -4,6 +4,7 @@ import ChatMessagesComp from './components/ChatMessagesComp'
 import EnquiryForm from './components/EnquiryForm'
 import CallForm from './components/CallForm'
 import { CONTACT_EMAIL, PHONE } from '../contact'
+import LoginGate from '../auth/LoginGate'
 import { findProducts, typeOf } from './findProducts'
 
 const chip = 'cursor-pointer rounded-full border border-emerald-200 bg-white px-4 py-2 hover:bg-emerald-50'
@@ -41,16 +42,23 @@ function ChatBot() {
       return
     }
     const types = [...new Set(matches.map(typeOf))]
+    if (types.length === 1) {
+      openForm(text, matches)
+      return
+    }
     say(text, 'Which type do you need?', { name: 'types', types, matches })
   }
 
-  function pickType(type) {
-    const items = step.matches.filter((item) => typeOf(item) === type)
-    say(type, 'Which fabric do you need?', { name: 'items', items })
+  // Opens the enquiry form for the chosen products
+  function openForm(userText, items) {
+    const names = [...new Set(items.map((item) => item.product_name))]
+    const product = names.length === 1 ? names[0] : typeOf(items[0])
+    const moq = Math.min(...items.map((item) => parseInt(item['MOQ (Minimum Order Quantity)'], 10)))
+    say(userText, 'Please share your requirement.', { name: 'form', item: { product, moq } })
   }
 
-  function pickProduct(item) {
-    say(item.product_name, `Please confirm: ${item.product_name}, ${item.color}, MOQ ${item['MOQ (Minimum Order Quantity)']}?`, { name: 'confirm', item })
+  function pickType(type) {
+    openForm(type, step.matches.filter((item) => typeOf(item) === type))
   }
 
   return (
@@ -65,16 +73,6 @@ function ChatBot() {
           </div>
         )}
 
-        {step.name === 'items' && (
-          <div className='flex flex-wrap gap-2'>
-            {step.items.map((item) => (
-              <button key={item.product_id} className={chip} onClick={() => pickProduct(item)}>
-                {item.product_name}
-              </button>
-            ))}
-          </div>
-        )}
-
         {step.name === 'other' && (
           <div className='flex flex-wrap gap-2'>
             {['T-Shirt', 'Shirt', 'Kurti', 'Hoodie'].map((name) => (
@@ -85,24 +83,23 @@ function ChatBot() {
         )}
 
         {step.name === 'call' && (
-          <CallForm
-            onSent={(call) => say('', `Thanks! Our sales team will call you on ${call.call_date} at ${call.call_time}.`, { name: 'start' })}
-            onCancel={() => say('Cancel', 'No problem. Search your product any time.', { name: 'start' })}
-          />
-        )}
-
-        {step.name === 'confirm' && (
-          <div className='flex gap-2'>
-            <button className={chip} onClick={() => say('Yes, confirm', 'Great. Please share your requirement.', { name: 'form', item: step.item })}>Yes, confirm</button>
-            <button className={chip} onClick={() => say('Change product', 'No problem. Search your product again.', { name: 'start' })}>Change product</button>
-          </div>
+          <LoginGate>
+            <CallForm
+              onSent={(call) => say('', `Thanks! Our sales team will call you on ${call.call_date} at ${call.call_time}.`, { name: 'start' })}
+              onCancel={() => say('Cancel', 'No problem. Search your product any time.', { name: 'start' })}
+            />
+          </LoginGate>
         )}
 
         {step.name === 'form' && (
-          <EnquiryForm
-            item={step.item}
-            onSent={() => say('', 'Thanks! Our sales team will contact you.', { name: 'start' })}
-          />
+          <LoginGate>
+            <EnquiryForm
+              key={step.item.product}
+              item={step.item}
+              onChange={() => say('Change product', 'No problem. Search your product again.', { name: 'start' })}
+              onSent={() => say('', 'Thanks! Our sales team will contact you.', { name: 'start' })}
+            />
+          </LoginGate>
         )}
       </ChatMessagesComp>
       )}
