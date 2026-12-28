@@ -1,14 +1,14 @@
 import { useEffect, useState } from 'react'
-import { onAuthStateChanged } from 'firebase/auth'
-import { auth } from '../firebase'
+import { supabase } from '../supabase'
 
 // The logged-in user, or null
 function useUser() {
-  const [user, setUser] = useState(auth?.currentUser ?? null)
+  const [user, setUser] = useState(null)
 
   useEffect(() => {
-    if (!auth) return
-    return onAuthStateChanged(auth, setUser)
+    // Also runs once at the start with the saved login
+    const { data } = supabase.auth.onAuthStateChange((event, session) => setUser(session?.user ?? null))
+    return () => data.subscription.unsubscribe()
   }, [])
 
   return user

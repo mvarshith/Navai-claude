@@ -1,80 +1,85 @@
 import { useState } from 'react'
-import {
-  createUserWithEmailAndPassword,
-  GoogleAuthProvider,
-  sendPasswordResetEmail,
-  signInWithEmailAndPassword,
-  signInWithPopup,
-} from 'firebase/auth'
-import { auth, isConfigured } from '../firebase'
+import { supabase } from '../supabase'
 import Modal from '../Modal'
 
 const messages = {
-  'auth/invalid-credential': 'Wrong email or password.',
-  'auth/email-already-in-use': 'This email already has an account. Please log in.',
-  'auth/weak-password': 'Password must be at least 6 characters.',
-  'auth/popup-closed-by-user': 'Google sign-in was closed. Please try again.',
+  invalid_credentials: 'Wrong email or password.',
+  user_already_exists: 'This email already has an account. Please log in.',
+  weak_password: 'Password must be at least 6 characters.',
+  email_not_confirmed: 'Please confirm your email first.',
+  over_email_send_rate_limit: 'Too many emails sent. Please try again later.',
 }
 
+const roles = [
+  { value: 'buyer', title: 'Buyer', text: 'Find products' },
+  { value: 'supplier', title: 'Supplier', text: 'List products' },
+]
+
 const input = 'rounded-lg border border-emerald-200 px-3 py-2'
+const link = 'cursor-pointer text-emerald-800'
 
 function LoginModal({ onClose }) {
   const [signup, setSignup] = useState(false)
-  const [email, setEmail] = useState('')
-  const [password, setPassword] = useState('')
+  const [role, setRole] = useState('')
+  const [values, setValues] = useState({ full_name: '', mobile: '', email: '', password: '' })
   const [status, setStatus] = useState('')
   const [busy, setBusy] = useState(false)
 
-  async function run(action, doneMessage) {
+  const set = (name) => (event) => setValues({ ...values, [name]: event.target.value })
+
+  async function handleSubmit(event) {
+    event.preventDefault()
+    const { email, password, full_name, mobile } = values
     setBusy(true)
     setStatus('')
-    try {
-      await action()
-      if (doneMessage) setStatus(doneMessage)
-      else onClose()
-    } catch (error) {
-      setStatus(messages[error.code] || 'Something went wrong. Please try again.')
-    }
+    const { data, error } = signup
+      ? await supabase.auth.signUp({ email, password, options: { data: { role, full_name, mobile } } })
+      : await supabase.auth.signInWithPassword({ email, password })
     setBusy(false)
+    if (error) setStatus(messages[error.code] || 'Something went wrong. Please try again.')
+    else if (data.session) onClose()
+    else setStatus('Check your email to confirm your account.')
   }
 
-  function handleSubmit(event) {
-    event.preventDefault()
-    const action = signup ? createUserWithEmailAndPassword : signInWithEmailAndPassword
-    run(() => action(auth, email, password))
-  }
-
-  function resetPassword() {
-    if (!email) return setStatus('Type your email first.')
-    run(() => sendPasswordResetEmail(auth, email), 'If this email has an account, a reset link has been sent.')
+  async function resetPassword() {
+    if (!values.email) return setStatus('Type your email first.')
+    const { error } = await supabase.auth.resetPasswordForEmail(values.email, { redirectTo: window.location.origin })
+    setStatus(error ? 'Could not send the email. Please try later.' : 'If this email has an account, a reset link has been sent.')
   }
 
   return (
     <Modal title={signup ? 'Create account' : 'Log in'} onClose={onClose}>
-      {!isConfigured ? (
-        <p>Login is not set up yet. Please check back soon.</p>
-      ) : (
-        <div className='flex flex-col gap-3 text-sm'>
-          <form onSubmit={handleSubmit} className='flex flex-col gap-3'>
-            <input type='email' required value={email} onChange={(event) => setEmail(event.target.value)}
-              aria-label='Email' placeholder='Email' className={input} />
-            <input type='password' required minLength={6} value={password} onChange={(event) => setPassword(event.target.value)}
-              aria-label='Password' placeholder='Password' className={input} />
-            <button disabled={busy} className='cursor-pointer rounded-lg bg-emerald-700 py-2 font-semibold text-white'>
-              {signup ? 'Sign up' : 'Log in'}
-            </button>
-          </form>
-          <button type='button' disabled={busy} onClick={() => run(() => signInWithPopup(auth, new GoogleAuthProvider()))}
-            className='cursor-pointer rounded-lg border border-emerald-200 py-2 font-semibold'>
-            Continue with Google
+      <div className='flex flex-col gap-3 text-sm'>
+        <form onSubmit={handleSubmit} className='flex flex-col gap-3'>
+          {signup && (
+            <>
+              <fieldset className='grid grid-cols-2 gap-2'>
+                <legend className='mb-2 font-semibold'>I want to join Navai as a</legend>
+                {roles.map((option) => (
+                  <label key={option.value} className='cursor-pointer rounded-xl border border-emerald-200 p-3 has-checked:bg-emerald-50 has-checked:border-emerald-700'>
+                    <input type='radio' name='role' required value={option.value} checked={role === option.value}
+                      onChange={() => setRole(option.value)} className='mr-2' />
+                    <b>{option.title}</b>
+                    <span className='block text-slate-600'>{option.text}</span>
+                  </label>
+                ))}
+              </fieldset>
+              <input required value={values.full_name} onChange={set('full_name')} aria-label='Your name' placeholder='Your name' className={input} />
+              <input type='tel' required value={values.mobile} onChange={set('mobile')} aria-label='Mobile number' placeholder='Mobile number' className={input} />
+            </>
+          )}
+          <input type='email' required value={values.email} onChange={set('email')} aria-label='Email' placeholder='Email' className={input} />
+          <input type='password' required minLength={6} value={values.password} onChange={set('password')} aria-label='Password' placeholder='Password' className={input} />
+          <button disabled={busy} className='cursor-pointer rounded-lg bg-emerald-700 py-2 font-semibold text-white'>
+            {signup ? 'Sign up' : 'Log in'}
           </button>
-          {!signup && <button type='button' onClick={resetPassword} className='cursor-pointer text-emerald-800'>Forgot password?</button>}
-          <button type='button' onClick={() => { setSignup(!signup); setStatus('') }} className='cursor-pointer text-emerald-800'>
-            {signup ? 'I already have an account' : 'New here? Create an account'}
-          </button>
-          <p role='status'>{status}</p>
-        </div>
-      )}
+        </form>
+        {!signup && <button type='button' onClick={resetPassword} className={link}>Forgot password?</button>}
+        <button type='button' onClick={() => { setSignup(!signup); setStatus('') }} className={link}>
+          {signup ? 'I already have an account' : 'New here? Create an account'}
+        </button>
+        <p role='status'>{status}</p>
+      </div>
     </Modal>
   )
 }

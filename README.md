@@ -6,9 +6,9 @@
 - Phone and city: src/contact.js
 - Logo: replace src/assets/Navai.png with your own file (same name)
 
-## Login (Firebase)
+## Login (Supabase)
 
-1. Create a project at console.firebase.google.com
-2. Authentication > Sign-in method: enable Email/Password and Google
-3. Project settings > Your apps > Web: copy the config into src/firebase.js
-4. To force login before sending forms, set REQUIRE_LOGIN = true in src/firebase.js
+1. SQL Editor: run supabase/setup.sql once
+2. Authentication > Sign In / Providers > Email: turn off "Confirm email" while testing
+3. Authentication > URL Configuration: set Site URL to http://localhost:5173
+4. To force login before sending forms, set REQUIRE_LOGIN = true in src/supabase.js

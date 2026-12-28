@@ -1,8 +1,9 @@
 import { useState } from 'react'
-import { signOut } from 'firebase/auth'
 import NavaiLogo from './assets/Navai.png'
-import { auth } from './firebase'
+import { supabase } from './supabase'
 import useUser from './auth/useUser'
+import useRole from './auth/useRole'
+import NewPassword from './auth/NewPassword'
 import LoginModal from './auth/LoginModal'
 import LoginGate from './auth/LoginGate'
 import Modal from './Modal'
@@ -10,6 +11,7 @@ import EnquiryForm from './Chatbot/components/EnquiryForm'
 
 function HomeNavBar() {
   const user = useUser()
+  const role = useRole(user)
   // Which popup is open: 'login', 'quote', 'sent' or none
   const [popup, setPopup] = useState('')
   const close = () => setPopup('')
@@ -26,8 +28,9 @@ function HomeNavBar() {
       <div className='flex flex-wrap items-center gap-3 text-sm font-semibold'>
         {user ? (
           <>
-            <span className='max-w-40 truncate'>{user.displayName || user.email}</span>
-            <button onClick={() => signOut(auth)} className='cursor-pointer text-emerald-800'>Log out</button>
+            <span className='max-w-40 truncate'>{user.user_metadata.full_name || user.email}</span>
+            {role && <span className='rounded-full bg-emerald-50 px-3 py-1 capitalize text-emerald-800'>{role}</span>}
+            <button onClick={() => supabase.auth.signOut()} className='cursor-pointer text-emerald-800'>Log out</button>
           </>
         ) : (
           <button onClick={() => setPopup('login')} className='cursor-pointer rounded-xl border border-emerald-700 px-5 py-3 text-emerald-800'>Log in / Sign up</button>
@@ -35,6 +38,7 @@ function HomeNavBar() {
         <button onClick={() => setPopup('quote')} className='cursor-pointer rounded-xl bg-emerald-700 px-5 py-3 text-white'>Request Quote</button>
       </div>
 
+      <NewPassword />
       {popup === 'login' && <LoginModal onClose={close} />}
       {(popup === 'quote' || popup === 'sent') && (
         <Modal title='Request a quote' onClose={close}>

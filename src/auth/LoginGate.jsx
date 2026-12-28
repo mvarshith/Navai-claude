@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { isConfigured, REQUIRE_LOGIN } from '../firebase'
+import { REQUIRE_LOGIN } from '../supabase'
 import useUser from './useUser'
 import LoginModal from './LoginModal'
 
@@ -8,7 +8,7 @@ function LoginGate({ children }) {
   const user = useUser()
   const [open, setOpen] = useState(false)
 
-  if (!REQUIRE_LOGIN || !isConfigured || user) return children
+  if (!REQUIRE_LOGIN || user) return children
 
   return (
     <div className='shrink-0 rounded-2xl border border-emerald-100 p-3'>
