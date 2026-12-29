@@ -5,7 +5,6 @@ import useUser from './auth/useUser'
 import useRole from './auth/useRole'
 import NewPassword from './auth/NewPassword'
 import LoginModal from './auth/LoginModal'
-import LoginGate from './auth/LoginGate'
 import Modal from './Modal'
 import EnquiryForm from './Chatbot/components/EnquiryForm'
 
@@ -53,15 +52,9 @@ function HomeNavBar() {
 
       <NewPassword />
       {popup === 'login' && <LoginModal onClose={close} />}
-      {(popup === 'quote' || popup === 'sent') && (
+      {popup === 'quote' && (
         <Modal title='Request a quote' onClose={close}>
-          {popup === 'sent' ? (
-            <p role='status'>Thanks! Our sales team will contact you.</p>
-          ) : (
-            <LoginGate>
-              <EnquiryForm onSent={() => setPopup('sent')} />
-            </LoginGate>
-          )}
+          <EnquiryForm onSent={close} />
         </Modal>
       )}
     </header>

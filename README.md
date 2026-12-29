@@ -11,4 +11,5 @@
 1. SQL Editor: run supabase/setup.sql once
 2. Authentication > Sign In / Providers > Email: turn off "Confirm email" while testing
 3. Authentication > URL Configuration: set Site URL to http://localhost:5173
-4. To force login before sending forms, set REQUIRE_LOGIN = true in src/supabase.js
+
+Visitors can fill in forms freely, and log in when they press Send.

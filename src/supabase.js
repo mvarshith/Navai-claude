@@ -6,6 +6,3 @@ export const supabase = createClient(
   'https://wuuyhtwmyhdamslkwvcj.supabase.co',
   'sb_publishable_9MgEyJphaNMm-NUvzXJmKw_VsMSXWAi',
 )
-
-// false: visitors can send forms without logging in. true: they must log in first
-export const REQUIRE_LOGIN = false

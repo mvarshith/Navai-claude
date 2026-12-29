@@ -4,6 +4,7 @@ import HomeNavBar from './HomeNavBar'
 import ChatBot from './Chatbot/Chatbot'
 import sendToSales from './sendToSales'
 import { PHONE, CITY } from './contact'
+import packaging from './assets/packaging.jpg'
 import industries from './india_industry_images.json'
 import products from './CLothing_scarped_Data(1).json'
 
@@ -15,7 +16,7 @@ const industryImage = (name, width = 500) =>
 
 const categories = [
   { label: 'Textiles & Apparel', name: 'Textiles & Apparel' },
-  { label: 'Packaging', name: 'Paper & Packaging' },
+  { label: 'Packaging', name: 'Paper & Packaging', image: packaging },
   { label: 'Electronics', name: 'Electronics & Semiconductor Manufacturing' },
   { label: 'Steel', name: 'Steel Manufacturing' },
   { label: 'Furniture & Wood', name: 'Furniture & Wood Manufacturing' },
@@ -89,7 +90,7 @@ function FrontPage() {
       <section className='bg-cover bg-center' style={{ backgroundImage: `url(${industryImage('Marine & Shipbuilding', 1600)})` }}>
         <div className='bg-emerald-50/75 px-4 py-12 flex flex-col items-center gap-5 text-center'>
           <Heading />
-          <p className='text-slate-600'>Tell us the product. Our sales team will get you a quote.</p>
+          <p className='text-slate-600'>Tell us the product. Our sourcing team will get you a quote.</p>
           <ChatBot />
         </div>
       </section>
@@ -97,9 +98,9 @@ function FrontPage() {
       <section id='categories' className='px-[6%] py-12 text-center'>
         <h2 className='mb-6 text-3xl font-bold'>Browse by Category</h2>
         <div className='grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4'>
-          {categories.map(({ label, name }) => (
+          {categories.map(({ label, name, image }) => (
             <div key={name}>
-              <img src={industryImage(name)} alt={label} className='aspect-square w-full rounded-2xl object-cover bg-emerald-50' />
+              <img src={image || industryImage(name)} alt={label} className='aspect-square w-full rounded-2xl object-cover bg-emerald-50' />
               <p className='mt-2 text-sm font-semibold'>{label}</p>
             </div>
           ))}

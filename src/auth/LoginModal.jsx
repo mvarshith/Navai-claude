@@ -18,9 +18,10 @@ const roles = [
 const input = 'rounded-lg border border-emerald-200 px-3 py-2'
 const link = 'cursor-pointer text-emerald-800'
 
-function LoginModal({ onClose }) {
-  const [signup, setSignup] = useState(false)
-  const [role, setRole] = useState('')
+// forRequest: opened while sending a form, so it starts on signup as a buyer
+function LoginModal({ onClose, onSuccess = onClose, forRequest = false }) {
+  const [signup, setSignup] = useState(forRequest)
+  const [role, setRole] = useState(forRequest ? 'buyer' : '')
   const [values, setValues] = useState({ full_name: '', mobile: '', email: '', password: '' })
   const [status, setStatus] = useState('')
   const [busy, setBusy] = useState(false)
@@ -37,7 +38,7 @@ function LoginModal({ onClose }) {
       : await supabase.auth.signInWithPassword({ email, password })
     setBusy(false)
     if (error) setStatus(messages[error.code] || 'Something went wrong. Please try again.')
-    else if (data.session) onClose()
+    else if (data.session) onSuccess()
     else setStatus('Check your email to confirm your account.')
   }
 
@@ -50,6 +51,7 @@ function LoginModal({ onClose }) {
   return (
     <Modal title={signup ? 'Create account' : 'Log in'} onClose={onClose}>
       <div className='flex flex-col gap-3 text-sm'>
+        {forRequest && <p className='rounded-lg bg-emerald-50 p-3'>Log in or create an account to send your request. Your details are saved in the form.</p>}
         <form onSubmit={handleSubmit} className='flex flex-col gap-3'>
           {signup && (
             <>

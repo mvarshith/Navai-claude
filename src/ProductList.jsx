@@ -1,15 +1,13 @@
 import { useState } from 'react'
 import data from './CLothing_scarped_Data(1).json'
 import Modal from './Modal'
-import LoginGate from './auth/LoginGate'
 import EnquiryForm from './Chatbot/components/EnquiryForm'
 import CallForm from './Chatbot/components/CallForm'
 
 function ProductList() {
-  // The open popup: { type: 'enquiry', 'call' or 'sent', item }, or null
+  // The open popup: { type: 'enquiry' or 'call', item }, or null
   const [popup, setPopup] = useState(null)
   const close = () => setPopup(null)
-  const sent = () => setPopup({ ...popup, type: 'sent' })
   const product = popup && `${popup.item.product_name} - ${popup.item['Business Name']}`
 
   return (
@@ -26,24 +24,18 @@ function ProductList() {
             <p>Rating: {item.Rating} · Customization: {item.Customize}</p>
             <div className='mt-auto grid grid-cols-2 gap-2 pt-3'>
               <button onClick={() => setPopup({ type: 'enquiry', item })} className='cursor-pointer rounded-lg bg-emerald-700 py-2.5 font-semibold text-white'>Enquiry</button>
-              <button onClick={() => setPopup({ type: 'call', item })} className='cursor-pointer rounded-lg border border-emerald-700 py-2.5 font-semibold text-emerald-800'>Request call</button>
+              <button onClick={() => setPopup({ type: 'call', item })} className='cursor-pointer rounded-lg border border-emerald-700 py-2.5 font-semibold text-emerald-800'>Request a callback</button>
             </div>
           </div>
         </div>
       ))}
 
       {popup && (
-        <Modal title={popup.type === 'call' ? 'Request a call' : 'Send enquiry'} onClose={close}>
-          {popup.type === 'sent' ? (
-            <p role='status'>Thanks! Our sales team will contact you.</p>
+        <Modal title={popup.type === 'call' ? 'Request a callback' : 'Send enquiry'} onClose={close}>
+          {popup.type === 'enquiry' ? (
+            <EnquiryForm item={{ product, moq: parseInt(popup.item['MOQ (Minimum Order Quantity)'], 10) }} onChange={close} onSent={close} />
           ) : (
-            <LoginGate>
-              {popup.type === 'enquiry' ? (
-                <EnquiryForm item={{ product, moq: parseInt(popup.item['MOQ (Minimum Order Quantity)'], 10) }} onChange={close} onSent={sent} />
-              ) : (
-                <CallForm product={product} onSent={sent} onCancel={close} />
-              )}
-            </LoginGate>
+            <CallForm product={product} onSent={close} onCancel={close} />
           )}
         </Modal>
       )}

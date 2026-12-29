@@ -4,7 +4,6 @@ import ChatMessagesComp from './components/ChatMessagesComp'
 import EnquiryForm from './components/EnquiryForm'
 import CallForm from './components/CallForm'
 import { CONTACT_EMAIL, PHONE } from '../contact'
-import LoginGate from '../auth/LoginGate'
 import { findProducts, typeOf } from './findProducts'
 
 const chip = 'cursor-pointer rounded-full border border-emerald-200 bg-white px-4 py-2 hover:bg-emerald-50'
@@ -23,8 +22,8 @@ function ChatBot() {
     setStep(nextStep)
   }
 
-  function bookCall(userText = 'Book a sales call') {
-    say(userText, 'Choose a date and time. Our sales team will call you.', { name: 'call' })
+  function bookCall(userText = 'Request a callback') {
+    say(userText, 'Choose a date and time. Our sourcing team will call you.', { name: 'call' })
   }
 
   function search(text) {
@@ -78,28 +77,24 @@ function ChatBot() {
             {['T-Shirt', 'Shirt', 'Kurti', 'Hoodie'].map((name) => (
               <button key={name} className={chip} onClick={() => search(name)}>{name}</button>
             ))}
-            <button className={chip} onClick={() => bookCall()}>Book a sales call</button>
+            <button className={chip} onClick={() => bookCall()}>Request a callback</button>
           </div>
         )}
 
         {step.name === 'call' && (
-          <LoginGate>
             <CallForm
-              onSent={(call) => say('', `Thanks! Our sales team will call you on ${call.call_date} at ${call.call_time}.`, { name: 'start' })}
+              onSent={(call) => say('', `✅ Thank you! Our sourcing team will call you on ${call.call_date} at ${call.call_time}.`, { name: 'start' })}
               onCancel={() => say('Cancel', 'No problem. Search your product any time.', { name: 'start' })}
             />
-          </LoginGate>
         )}
 
         {step.name === 'form' && (
-          <LoginGate>
             <EnquiryForm
               key={step.item.product}
               item={step.item}
               onChange={() => say('Change product', 'No problem. Search your product again.', { name: 'start' })}
-              onSent={() => say('', 'Thanks! Our sales team will contact you.', { name: 'start' })}
+              onSent={() => say('', '✅ Thank you! Our sourcing team will call you soon.', { name: 'start' })}
             />
-          </LoginGate>
         )}
       </ChatMessagesComp>
       )}
@@ -111,7 +106,7 @@ function ChatBot() {
           {['T-Shirt', 'Shirt', 'Kurti', 'Hoodie'].map((name) => (
             <button key={name} className={chip} onClick={() => search(name)}>{name}</button>
           ))}
-          <button className={`${chip} font-semibold text-emerald-800`} onClick={() => bookCall()}>Book a sales call</button>
+          <button className={`${chip} font-semibold text-emerald-800`} onClick={() => bookCall()}>Request a callback</button>
           {PHONE && <a className={chip} href={`tel:${PHONE}`}>Call now</a>}
         </div>
       )}
